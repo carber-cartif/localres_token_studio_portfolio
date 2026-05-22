@@ -1,0 +1,123 @@
+[
+  {
+    "id": "0e47322357b178f9b86143daf7a893f474b21bda",
+    "name": "localRes",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "brand/localRes": "enabled",
+      "semantic/typography": "enabled",
+      "semantic/colors": "enabled",
+      "style/rounder": "enabled",
+      "components/selectable/button": "enabled",
+      "components/selectable/icon": "enabled",
+      "components/selectable/formControl": "enabled",
+      "components/selectable/slider": "enabled",
+      "components/selectable/card": "enabled",
+      "components/selectable/menu": "enabled",
+      "components/selectable/toggle": "enabled",
+      "components/non-selectable/badge": "enabled",
+      "components/non-selectable/tooltip": "enabled",
+      "components/selectable/textInput": "enabled",
+      "semantic/layout": "enabled"
+    },
+    "$figmaCollectionId": "VariableCollectionId:528:15323",
+    "$figmaModeId": "528:10",
+    "$figmaVariableReferences": {},
+    "group": "brandColor"
+  },
+  {
+    "id": "f0fd3614d0016979783b788f87e1de6d68ee6cb5",
+    "name": "enpower",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "brand/enpower": "enabled",
+      "semantic/typography": "enabled",
+      "semantic/colors": "enabled",
+      "style/default": "enabled",
+      "components/selectable/button": "enabled",
+      "components/selectable/icon": "enabled",
+      "components/selectable/formControl": "enabled",
+      "components/selectable/slider": "enabled",
+      "components/selectable/card": "enabled",
+      "components/selectable/menu": "enabled",
+      "components/selectable/toggle": "enabled",
+      "components/non-selectable/badge": "enabled",
+      "components/non-selectable/tooltip": "enabled",
+      "components/selectable/textInput": "enabled",
+      "semantic/layout": "enabled"
+    },
+    "$figmaCollectionId": "VariableCollectionId:528:15323",
+    "$figmaModeId": "528:11",
+    "$figmaVariableReferences": {},
+    "group": "brandColor"
+  },
+  {
+    "id": "b86147eb88eab8421c2667d5a9a033924b48c38f",
+    "name": "creteValley",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "brand/creteValley": "enabled",
+      "style/sharper": "enabled",
+      "semantic/typography": "enabled",
+      "semantic/colors": "enabled",
+      "components/selectable/button": "enabled",
+      "components/selectable/icon": "enabled",
+      "components/selectable/formControl": "enabled",
+      "components/selectable/slider": "enabled",
+      "components/selectable/card": "enabled",
+      "components/selectable/menu": "enabled",
+      "components/selectable/toggle": "enabled",
+      "components/non-selectable/badge": "enabled",
+      "components/non-selectable/tooltip": "enabled",
+      "components/selectable/textInput": "enabled",
+      "semantic/layout": "enabled"
+    },
+    "$figmaCollectionId": "VariableCollectionId:528:15323",
+    "$figmaModeId": "528:12",
+    "$figmaVariableReferences": {},
+    "group": "brandColor"
+  },
+  {
+    "id": "5292f6da79fb0b0694703ee0704a3a9c13dcce0f",
+    "name": "english",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "language/english": "enabled"
+    },
+    "group": "language"
+  },
+  {
+    "id": "da17da7006ce0c4f08e8ff7f7d0ea9d319529142",
+    "name": "spanish",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "language/spanish": "enabled"
+    },
+    "group": "language"
+  },
+  {
+    "id": "899e8b6f8e90180f92db7f125f26194d3f8f3645",
+    "name": "german",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "language/german": "enabled"
+    },
+    "group": "language"
+  },
+  {
+    "id": "701f0a3761bff34c66ad301fdc9381922b43de45",
+    "name": "italian",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "core": "source",
+      "language/italian": "enabled"
+    },
+    "group": "language"
+  }
+]

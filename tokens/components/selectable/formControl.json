@@ -1,0 +1,54 @@
+{
+  "size": {
+    "formControl": {
+      "value": "{size.icon.m}",
+      "type": "sizing"
+    }
+  },
+  "color": {
+    "formControl": {
+      "surface": {
+        "unchecked": {
+          "value": "{color.neutral.white}",
+          "type": "color"
+        },
+        "checked": {
+          "value": "{color.primary.base}",
+          "type": "color"
+        },
+        "disabled": {
+          "value": "{color.neutral.softer}",
+          "type": "color"
+        }
+      },
+      "check": {
+        "active": {
+          "value": "{color.neutral.white}",
+          "type": "color"
+        },
+        "disabled": {
+          "value": "{color.neutral.soft}",
+          "type": "color"
+        }
+      }
+    }
+  },
+  "border": {
+    "radioButton": {
+      "active": {
+        "value": {
+          "color": "{color.neutral.base}",
+          "width": "{borderWidth.xs}"
+        },
+        "type": "border"
+      },
+      "disabled": {
+        "value": {
+          "color": "{color.neutral.soft}",
+          "width": "{borderWidth.xs}"
+        },
+        "type": "border"
+      }
+    }
+  }
+}

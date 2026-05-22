@@ -1,0 +1,73 @@
+{
+  "size": {
+    "sliderHandle": {
+      "value": "24",
+      "type": "sizing"
+    },
+    "sliderTrack": {
+      "value": "8",
+      "type": "sizing"
+    },
+    "sliderLimitLabel": {
+      "value": "40",
+      "type": "sizing"
+    }
+  },
+  "color": {
+    "slider": {
+      "handle": {
+        "value": "{color.primary.softer}",
+        "type": "color"
+      },
+      "track": {
+        "value": "{color.primary.base}",
+        "type": "color"
+      },
+      "rail": {
+        "value": "{color.neutral.soft}",
+        "type": "color"
+      }
+    }
+  },
+  "border": {
+    "slider": {
+      "value": {
+        "color": "{color.primary.stronger}",
+        "width": "{borderWidth.l}"
+      },
+      "type": "border"
+    }
+  },
+  "slider": {
+    "m": {
+      "value": {
+        "height": "{size.sliderTrack}",
+        "borderRadius": "{borderRadius.slider}",
+        "fill": "{color.slider.rail}",
+        "maxWidth": "240"
+      },
+      "type": "composition"
+    },
+    "l": {
+      "value": {
+        "height": "{size.sliderTrack}",
+        "borderRadius": "{borderRadius.slider}",
+        "fill": "{color.slider.rail}",
+        "maxWidth": "340"
+      },
+      "type": "composition"
+    }
+  },
+  "width": {
+    "sliderRail": {
+      "m": {
+        "value": "240",
+        "type": "sizing"
+      },
+      "l": {
+        "value": "340",
+        "type": "sizing"
+      }
+    }
+  }
+}

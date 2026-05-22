@@ -1,0 +1,56 @@
+{
+  "borderRadius": {
+    "default": {
+      "value": "{borderRadius.xl}",
+      "type": "borderRadius"
+    },
+    "badge": {
+      "value": "{borderRadius.pill}",
+      "type": "borderRadius"
+    },
+    "button": {
+      "value": "{borderRadius.pill}",
+      "type": "borderRadius"
+    },
+    "card": {
+      "value": "{borderRadius.xl}",
+      "type": "borderRadius"
+    },
+    "checkBox": {
+      "value": "{borderRadius.s}",
+      "type": "borderRadius"
+    },
+    "focusRing": {
+      "value": "{borderRadius.pill}",
+      "type": "borderRadius"
+    },
+    "illustrationIcon": {
+      "value": "{borderRadius.button}",
+      "type": "borderRadius"
+    },
+    "menuItem": {
+      "value": "{borderRadius.m}",
+      "type": "borderRadius"
+    },
+    "menu": {
+      "value": "{borderRadius.l}",
+      "type": "borderRadius"
+    },
+    "radioButton": {
+      "value": "{borderRadius.pill}",
+      "type": "borderRadius"
+    },
+    "slider": {
+      "value": "{borderRadius.pill}",
+      "type": "borderRadius"
+    },
+    "toggle": {
+      "value": "{borderRadius.pill}",
+      "type": "borderRadius"
+    },
+    "tooltip": {
+      "value": "{borderRadius.m}",
+      "type": "borderRadius"
+    }
+  }
+}

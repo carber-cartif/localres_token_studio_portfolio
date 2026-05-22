@@ -1,0 +1,191 @@
+{
+  "size": {
+    "icon": {
+      "xs": {
+        "value": "12",
+        "type": "sizing"
+      },
+      "s": {
+        "value": "16",
+        "type": "sizing"
+      },
+      "m": {
+        "value": "20",
+        "type": "sizing"
+      },
+      "l": {
+        "value": "24",
+        "type": "sizing"
+      },
+      "xl": {
+        "value": "56",
+        "type": "sizing"
+      },
+      "2xl": {
+        "value": "64",
+        "type": "sizing"
+      },
+      "3xl": {
+        "value": "80",
+        "type": "sizing"
+      }
+    }
+  },
+  "border": {
+    "icon": {
+      "coloredBg": {
+        "value": {
+          "color": "{color.neutral.white}",
+          "width": ""
+        },
+        "type": "border"
+      },
+      "lightBg": {
+        "default": {
+          "value": {
+            "color": "{color.button.text.secondary.default}",
+            "width": ""
+          },
+          "type": "border"
+        },
+        "hover": {
+          "value": {
+            "color": "{color.button.text.secondary.hover}"
+          },
+          "type": "border"
+        },
+        "disabled": {
+          "value": {
+            "color": "{color.button.text.secondary.disabled}",
+            "width": ""
+          },
+          "type": "border"
+        }
+      },
+      "tertiary-inverse": {
+        "default": {
+          "value": {
+            "color": "{color.button.text.tertiary-inverse.default}",
+            "width": ""
+          },
+          "type": "border"
+        },
+        "hover": {
+          "value": {
+            "color": "{color.button.text.tertiary-inverse.hover}",
+            "width": ""
+          },
+          "type": "border"
+        },
+        "disabled": {
+          "value": {
+            "color": "{color.button.text.tertiary-inverse.disabled}",
+            "width": ""
+          },
+          "type": "border"
+        }
+      },
+      "link": {
+        "default": {
+          "value": {
+            "color": "{color.button.text.link.default}",
+            "width": ""
+          },
+          "type": "border"
+        },
+        "pressed": {
+          "value": {
+            "color": "{color.button.text.link.pressed}",
+            "width": ""
+          },
+          "type": "border"
+        }
+      }
+    },
+    "badgeIcon": {
+      "primary": {
+        "value": {
+          "color": "{color.badge.text.primary}",
+          "width": "{borderWidth.s}"
+        },
+        "type": "border"
+      },
+      "default": {
+        "value": {
+          "color": "{color.badge.text.default}",
+          "width": "{borderWidth.s}"
+        },
+        "type": "border"
+      },
+      "success": {
+        "value": {
+          "color": "{color.badge.text.success}",
+          "width": "{borderWidth.s}"
+        },
+        "type": "border"
+      },
+      "warning": {
+        "value": {
+          "color": "{color.badge.text.warning}",
+          "width": "{borderWidth.s}"
+        },
+        "type": "border"
+      },
+      "error": {
+        "value": {
+          "color": "{color.badge.text.error}",
+          "width": "{borderWidth.s}"
+        },
+        "type": "border"
+      }
+    }
+  },
+  "borderWidth": {
+    "icon": {
+      "xs": {
+        "value": "{borderWidth.xs}",
+        "type": "borderWidth"
+      },
+      "s": {
+        "value": "{borderWidth.s}",
+        "type": "borderWidth"
+      },
+      "m": {
+        "value": "{borderWidth.s}",
+        "type": "borderWidth"
+      },
+      "l": {
+        "value": "{borderWidth.m}",
+        "type": "borderWidth"
+      },
+      "xl": {
+        "value": "{borderWidth.l}",
+        "type": "borderWidth"
+      }
+    }
+  },
+  "color": {
+    "illustrationIcon": {
+      "default": {
+        "icon": {
+          "value": "{color.primary.base}",
+          "type": "color"
+        },
+        "background": {
+          "value": "{color.primary.softest}",
+          "type": "color"
+        }
+      },
+      "selected": {
+        "icon": {
+          "value": "{color.primary.base}",
+          "type": "color"
+        },
+        "background": {
+          "value": "{color.primary.base}",
+          "type": "color"
+        }
+      }
+    }
+  }
+}

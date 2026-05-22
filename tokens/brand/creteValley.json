@@ -1,0 +1,96 @@
+{
+  "primary": {
+    "softest": {
+      "value": "{color.tropical_teal.25}",
+      "type": "color"
+    },
+    "softer": {
+      "value": "{color.tropical_teal.50}",
+      "type": "color"
+    },
+    "soft": {
+      "value": "{color.tropical_teal.200}",
+      "type": "color"
+    },
+    "base": {
+      "value": "{color.tropical_teal.400}",
+      "type": "color"
+    },
+    "strong": {
+      "value": "{color.tropical_teal.600}",
+      "type": "color"
+    },
+    "stronger": {
+      "value": "{color.tropical_teal.700}",
+      "type": "color"
+    }
+  },
+  "accent": {
+    "softest": {
+      "value": "{color.lime_zest.25}",
+      "type": "color"
+    },
+    "softer": {
+      "value": "{color.lime_zest.50}",
+      "type": "color"
+    },
+    "soft": {
+      "value": "{color.lime_zest.300}",
+      "type": "color"
+    },
+    "base": {
+      "value": "{color.lime_zest.400}",
+      "type": "color"
+    },
+    "strong": {
+      "value": "{color.lime_zest.700}",
+      "type": "color"
+    },
+    "stronger": {
+      "value": "{color.lime_zest.800}",
+      "type": "color"
+    }
+  },
+  "fontFamily": {
+    "font": {
+      "value": "Inter",
+      "type": "fontFamilies",
+      "description": "Project's font family"
+    },
+    "link": {
+      "value": "Roboto",
+      "type": "fontFamilies"
+    }
+  },
+  "text": {
+    "projectName": {
+      "value": "CRETE VALLEY",
+      "type": "text"
+    }
+  },
+  "fontWeight": {
+    "semiBold": {
+      "value": "SemiBold",
+      "type": "fontWeights",
+      "description": "IMPORTANT: Update in case the font family associated to the project changes.\nFor 'Roboto' and 'Open Sans' font families: SemiBold.\nFor 'Inter' font family: Semi Bold."
+    },
+    "extraBold": {
+      "value": "ExtraBold",
+      "type": "fontWeights",
+      "description": "IMPORTANT: Update in case the font family associated to the project changes.\nFor 'Roboto' and 'Open Sans' font families: ExtraBold.\nFor 'Inter' font family: Extra Bold.\n"
+    }
+  },
+  "surface-copy": {
+    "value": {
+      "horizontalPadding": "{space.125}",
+      "borderRadius": "{borderRadius.button}",
+      "minHeight": "{size.buttonHeight.m}",
+      "minWidth": "{size.buttonHeight.m}*2.5",
+      "maxWidth": "312",
+      "itemSpacing": "{space.75}",
+      "boxShadow": "{boxShadow.xs}",
+      "maxHeight": "24"
+    },
+    "type": "composition"
+  }
+}

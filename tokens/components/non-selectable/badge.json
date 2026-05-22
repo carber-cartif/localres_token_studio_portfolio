@@ -1,0 +1,68 @@
+{
+  "color": {
+    "badge": {
+      "surface": {
+        "default": {
+          "value": "{color.neutral.soft}",
+          "type": "color"
+        },
+        "brand": {
+          "value": "{color.primary.softer}",
+          "type": "color"
+        },
+        "error": {
+          "value": "{color.error.softer}",
+          "type": "color"
+        },
+        "warning": {
+          "value": "{color.warning.softer}",
+          "type": "color"
+        },
+        "success": {
+          "value": "{color.success.softer}",
+          "type": "color"
+        }
+      },
+      "text": {
+        "default": {
+          "value": "{color.neutral.strong}",
+          "type": "color"
+        },
+        "primary": {
+          "value": "{color.primary.strong}",
+          "type": "color"
+        },
+        "error": {
+          "value": "{color.error.strong}",
+          "type": "color"
+        },
+        "warning": {
+          "value": "{color.warning.stronger}",
+          "type": "color"
+        },
+        "success": {
+          "value": "{color.success.strong}",
+          "type": "color"
+        }
+      }
+    }
+  },
+  "badge": {
+    "surface": {
+      "value": {
+        "horizontalPadding": "{space.50}",
+        "verticalPadding": "{space.0}",
+        "itemSpacing": "{space.25}",
+        "borderRadius": "{borderRadius.badge}",
+        "minHeight": "20"
+      },
+      "type": "composition"
+    },
+    "text": {
+      "value": {
+        "typography": "{typography.common.label.s}"
+      },
+      "type": "composition"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "color": {
+    "button": {
+      "surface": {
+        "secondary": {
+          "disabled": {
+            "value": "{color.neutral.softer}",
+            "type": "color"
+          },
+          "default": {
+            "value": "{color.neutral.white}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{color.neutral.softer}",
+            "type": "color"
+          },
+          "pressed": {
+            "value": "{color.neutral.soft}",
+            "type": "color"
+          }
+        },
+        "primary": {
+          "disabled": {
+            "value": "{color.primary.soft}",
+            "type": "color"
+          },
+          "default": {
+            "value": "{color.primary.base}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{color.primary.strong}",
+            "type": "color"
+          },
+          "pressed": {
+            "value": "{color.primary.stronger}",
+            "type": "color"
+          }
+        },
+        "accent": {
+          "disabled": {
+            "value": "{color.accent.soft}",
+            "type": "color"
+          },
+          "default": {
+            "value": "{color.accent.base}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{color.accent.strong}",
+            "type": "color"
+          },
+          "pressed": {
+            "value": "{color.accent.stronger}",
+            "type": "color"
+          }
+        }
+      },
+      "text": {
+        "primary": {
+          "value": "{color.neutral.white}",
+          "type": "color"
+        },
+        "tertiary-inverse": {
+          "default": {
+            "value": "{color.neutral.white}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{color.primary.soft}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{color.primary.base}",
+            "type": "color"
+          }
+        },
+        "secondary": {
+          "default": {
+            "value": "{color.neutral.stronger}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{color.neutral.base}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{color.neutral.soft}",
+            "type": "color"
+          }
+        },
+        "link": {
+          "default": {
+            "value": "{color.primary.base}",
+            "type": "color"
+          },
+          "pressed": {
+            "value": "{color.primary.stronger}",
+            "type": "color"
+          }
+        }
+      }
+    }
+  },
+  "button": {
+    "m": {
+      "surface": {
+        "value": {
+          "horizontalPadding": "{space.125}",
+          "borderRadius": "{borderRadius.button}",
+          "minHeight": "{size.buttonHeight.m}",
+          "minWidth": "{size.buttonHeight.m}*2.5",
+          "maxWidth": "312",
+          "itemSpacing": "{space.75}",
+          "boxShadow": "{boxShadow.xs}"
+        },
+        "type": "composition"
+      },
+      "text": {
+        "value": {
+          "typography": "{typography.common.label.m}"
+        },
+        "type": "composition"
+      }
+    },
+    "s": {
+      "surface": {
+        "value": {
+          "horizontalPadding": "{space.100}",
+          "borderRadius": "{borderRadius.button}",
+          "minHeight": "{size.buttonHeight.s}",
+          "minWidth": "{size.buttonHeight.s}*2.5",
+          "maxWidth": "312",
+          "itemSpacing": "{space.50}",
+          "boxShadow": "{boxShadow.xs}"
+        },
+        "type": "composition"
+      },
+      "text": {
+        "value": {
+          "typography": "{typography.common.label.s}"
+        },
+        "type": "composition"
+      }
+    },
+    "link": {
+      "s": {
+        "text": {
+          "value": {
+            "typography": "{typography.common.body.s}"
+          },
+          "type": "composition"
+        }
+      },
+      "m": {
+        "text": {
+          "value": {
+            "typography": "{typography.common.body.m}"
+          },
+          "type": "composition"
+        }
+      }
+    },
+    "tertiary": {
+      "value": {
+        "boxShadow": "{boxShadow.none}",
+        "itemSpacing": "{space.50}",
+        "maxWidth": "280"
+      },
+      "type": "composition"
+    }
+  },
+  "iconButton": {
+    "s": {
+      "value": {
+        "borderRadius": "{borderRadius.button}",
+        "boxShadow": "{boxShadow.xs}",
+        "height": "{size.buttonHeight.s}",
+        "width": "{size.buttonHeight.s}"
+      },
+      "type": "composition"
+    },
+    "m": {
+      "value": {
+        "borderRadius": "{borderRadius.button}",
+        "boxShadow": "{boxShadow.xs}",
+        "height": "{size.buttonHeight.m}",
+        "width": "{size.buttonHeight.m}"
+      },
+      "type": "composition"
+    },
+    "l": {
+      "value": {
+        "borderRadius": "{borderRadius.button}",
+        "boxShadow": "{boxShadow.xs}",
+        "height": "{size.buttonHeight.l}",
+        "width": "{size.buttonHeight.l}"
+      },
+      "type": "composition"
+    }
+  },
+  "link": {
+    "textButton": {
+      "value": {
+        "fill": "{color.button.surface.primary.default}",
+        "fontFamilies": "{fontFamily.link}"
+      },
+      "type": "composition"
+    }
+  },
+  "radioButton": {
+    "default": {
+      "value": {
+        "height": "4"
+      },
+      "type": "composition"
+    }
+  },
+  "size": {
+    "buttonHeight": {
+      "s": {
+        "value": "32",
+        "type": "sizing"
+      },
+      "m": {
+        "value": "48",
+        "type": "sizing"
+      },
+      "l": {
+        "value": "56",
+        "type": "sizing"
+      }
+    }
+  },
+  "border": {
+    "button": {
+      "secondary": {
+        "value": {
+          "color": "{color.neutral.base}",
+          "width": "{borderWidth.xs}"
+        },
+        "type": "border"
+      },
+      "secondary-disabled": {
+        "value": {
+          "color": "{color.neutral.soft}",
+          "width": "{borderWidth.xs}"
+        },
+        "type": "border"
+      }
+    },
+    "focusRing": {
+      "value": {
+        "color": "{color.primary.base}",
+        "width": "2"
+      },
+      "type": "border"
+    }
+  }
+}

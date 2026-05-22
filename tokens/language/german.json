@@ -1,0 +1,308 @@
+{
+  "NAVIGATION": {
+    "ADD_DETAILS": {
+      "value": "DETAILS HINZUFÜGEN, UM DIE GENAUIGKEIT ZU VERBESSERN",
+      "type": "text"
+    },
+    "BACK": {
+      "value": "Zurück",
+      "type": "text"
+    },
+    "CANCEL": {
+      "value": "Abbrechen",
+      "type": "text"
+    },
+    "CLOSE": {
+      "value": "Schließen",
+      "type": "text"
+    },
+    "CONTINUE": {
+      "value": "Fortfahren",
+      "type": "text"
+    },
+    "COPYRIGHT": {
+      "value": "Copyright © Fundación CARTIF. Alle Rechte vorbehalten",
+      "type": "text"
+    },
+    "NEXT": {
+      "value": "Weiter",
+      "type": "text"
+    },
+    "OK": {
+      "value": "OK",
+      "type": "text"
+    },
+    "QUIT": {
+      "value": "Beenden",
+      "type": "text"
+    },
+    "SAVE": {
+      "value": "Speichern",
+      "type": "text"
+    },
+    "SEE_MORE": {
+      "value": "Mehr anzeigen",
+      "type": "text"
+    },
+    "SEE_LESS": {
+      "value": "Weniger anzeigen",
+      "type": "text"
+    }
+  },
+  "LANDING": {
+    "DISPLAY": {
+      "value": "Entdecken Sie die Kraft von Menschen, die zusammenarbeiten",
+      "type": "text"
+    },
+    "SUB_DISPLAY": {
+      "value": "Welche Vorteile gibt es? Was sind die besten Optionen für Sie? Erstellen Sie Ihre Energiegemeinschaft und finden Sie es heraus!",
+      "type": "text"
+    },
+    "MAIN_CTA": {
+      "value": "Loslegen",
+      "type": "text"
+    },
+    "SECONDARY_CTA": {
+      "value": "Module anzeigen",
+      "type": "text"
+    },
+    "MODULES": {
+      "HEADING": {
+        "value": "Holen Sie sich, was Sie wirklich brauchen",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Wählen Sie aus den verschiedenen Modulen je nach Ihren Interessen aus",
+        "type": "text"
+      },
+      "BASIC": {
+        "HEADING": {
+          "value": "Geführtes Modellieren",
+          "type": "text"
+        }
+      },
+      "ADVANCED": {
+        "HEADING": {
+          "value": "Erweitertes Modellieren",
+          "type": "text"
+        }
+      },
+      "NETWORKS": {
+        "HEADING": {
+          "value": "Netzwerkberechnung",
+          "type": "text"
+        }
+      }
+    },
+    "PRIVACY_POLICY": {
+      "value": "Datenschutzerklärung",
+      "type": "text"
+    },
+    "TERMS_AND_CONDITIONS": {
+      "value": "AGB",
+      "type": "text"
+    }
+  },
+  "BASELINE": {
+    "USER_TYPE": {
+      "HEADING": {
+        "value": "Wo ist Ihre Gemeinschaft?",
+        "type": "text"
+      }
+    },
+    "LOCATION": {
+      "BASIC": {
+        "HEADING": {
+          "value": "Wo ist Ihre Gemeinschaft?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Wählen Sie auf der Karte aus oder suchen Sie eine Adresse",
+          "type": "text"
+        },
+        "ALERT": {
+          "value": "Um Ihre Gemeinschaft zu erstellen, müssen wir ihren Standort kennen. Bitte geben Sie einen an, um fortzufahren",
+          "type": "text"
+        }
+      }
+    },
+    "SIZE": {
+      "BASIC": {
+        "HEADING": {
+          "value": "Wie groß ist Ihre Gemeinschaft?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Wählen Sie die Anzahl der Mitglieder aus",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "Mitglieder",
+          "type": "text"
+        }
+      },
+      "ADVANCED": {
+        "BODY_STEP1": {
+          "value": "Wählen Sie den Bereich aus, in dem sich die Gebäude Ihrer Gemeinschaft befinden",
+          "type": "text"
+        }
+      }
+    },
+    "ALERT": {
+      "QUIT": {
+        "HEADING": {
+          "value": "Sind Sie sicher, dass Sie beenden möchten?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Wenn Sie diesen Satz von Schritten nicht abschließen, gehen Ihre Fortschritte verloren.",
+          "type": "text"
+        }
+      }
+    }
+  },
+  "MAP": {
+    "SEARCH": {
+      "value": "Standort suchen",
+      "type": "text"
+    }
+  },
+  "CREATE_SCENARIOS": {
+    "GOAL_MENU": {
+      "HEADING": {
+        "value": "Was ist das Hauptziel Ihres Szenarios?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Wählen Sie eine der vordefinierten Optionen aus oder erstellen Sie Ihre eigene",
+        "type": "text"
+      },
+      "SELF_SUFFICIENCY": {
+        "GOAL": {
+          "value": "Selbstversorgung",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Reduzieren Sie Ihre Abhängigkeit von externen Quellen",
+          "type": "text"
+        },
+        "ALERT": {
+          "value": "Erzählende Bildunterschrift",
+          "type": "text"
+        }
+      },
+      "ELECTRIFICATION": {
+        "GOAL": {
+          "value": "Elektrifizierung",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Platzhalter-Bildunterschrift",
+          "type": "text"
+        }
+      },
+      "RESILIENCE": {
+        "GOAL": {
+          "value": "Energieunabhängigkeit",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Steigern Sie die Unabhängigkeit vor Stromausfällen",
+          "type": "text"
+        }
+      },
+      "GUIDED": {
+        "GOAL": {
+          "value": "Ich bin mir nicht sicher",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Lassen Sie uns Sie dabei unterstützen, das beste Ziel für Sie zu finden",
+          "type": "text"
+        }
+      },
+      "E_MOBILITY": {
+        "GOAL": {
+          "value": "Elektromobilität",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Elektromobilität",
+          "type": "text"
+        }
+      },
+      "OTHER": {
+        "GOAL": {
+          "value": "Etwas anderes",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Mein Ziel ist nicht unter den vorherigen aufgeführt",
+          "type": "text"
+        }
+      }
+    },
+    "SELF_SUFFICIENCY": {
+      "HEADING": {
+        "value": "Wie viel Selbstversorgung möchten Sie erreichen?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Ziehen Sie den Schieberegler von 0% (vollständige Abhängigkeit) auf 100% (totale Selbstversorgung)",
+        "type": "text"
+      },
+      "ALERT": {
+        "value": "{CREATE_SCENARIOS.GOAL_MENU.SELF_SUFFICIENCY.ALERT}",
+        "type": "text"
+      }
+    }
+  },
+  "MENU": {
+    "HOME": {
+      "value": "Startseite",
+      "type": "text"
+    },
+    "ABOUT": {
+      "value": "Über das Projekt",
+      "type": "text"
+    },
+    "SETTINGS": {
+      "value": "Einstellungen",
+      "type": "text"
+    },
+    "LOG_OUT": {
+      "value": "Abmelden",
+      "type": "text"
+    }
+  },
+  "LANGUAGE_MENU": {
+    "LANGUAGE": {
+      "value": "Sprache",
+      "type": "text"
+    },
+    "ENGLISH": {
+      "value": "Englisch",
+      "type": "text"
+    },
+    "SPANISH": {
+      "value": "Spanisch",
+      "type": "text"
+    },
+    "GERMAN": {
+      "value": "Deutsch",
+      "type": "text"
+    },
+    "ITALIAN": {
+      "value": "Italienisch",
+      "type": "text"
+    },
+    "SWEDISH": {
+      "value": "Schwedisch",
+      "type": "text"
+    },
+    "BASQUE": {
+      "value": "Baskisch",
+      "type": "text"
+    }
+  }
+}

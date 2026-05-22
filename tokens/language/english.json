@@ -1,0 +1,2970 @@
+{
+    "NAVIGATION": {
+        "ADD_DETAILS": {
+            "value": "ADD DETAILS TO IMPROVE THE ACCURACY",
+            "type": "text"
+        },
+        "BACK": {
+            "value": "Go back",
+            "type": "text"
+        },
+        "CANCEL": {
+            "value": "Cancel",
+            "type": "text"
+        },
+        "CLOSE": {
+            "value": "Close",
+            "type": "text"
+        },
+        "CONTINUE": {
+            "value": "Continue",
+            "type": "text"
+        },
+        "COPYRIGHT": {
+            "value": "Copyright \u00a9 Fundaci\u00f3n CARTIF. All rights reserved",
+            "type": "text"
+        },
+        "NEXT": {
+            "value": "Next",
+            "type": "text"
+        },
+        "OK": {
+            "value": "OK",
+            "type": "text"
+        },
+        "QUIT": {
+            "value": "Quit",
+            "type": "text"
+        },
+        "SAVE": {
+            "value": "Save",
+            "type": "text"
+        },
+        "SAVE_ALL": {
+            "value": "Save all",
+            "type": "text"
+        },
+        "SEE_MORE": {
+            "value": "See more",
+            "type": "text"
+        },
+        "SEE_LESS": {
+            "value": "See less",
+            "type": "text"
+        },
+        "TRY_AGAIN": {
+            "value": "Try again",
+            "type": "text"
+        },
+        "SKIP": {
+            "value": "Skip",
+            "type": "text"
+        },
+        "ACCESS": {
+            "value": "Access",
+            "type": "text"
+        },
+        "SEND": {
+            "value": "Send",
+            "type": "text"
+        },
+        "READ_MORE": {
+            "value": "Read more",
+            "type": "text"
+        },
+        "REMOVE": {
+            "value": "Remove",
+            "type": "text"
+        },
+        "OR": {
+            "value": "Or",
+            "type": "text"
+        },
+        "ALL": {
+            "value": "All",
+            "type": "text"
+        },
+        "ABOUT": {
+            "value": "About",
+            "type": "text"
+        }
+    },
+    "MENU": {
+        "MOBILE": {
+            "HOME": {
+                "value": "Home",
+                "type": "text"
+            },
+            "FAQ": {
+                "value": "FAQ",
+                "type": "text"
+            },
+            "ABOUT": {
+                "value": "About the project",
+                "type": "text"
+            },
+            "SETTINGS": {
+                "value": "Settings",
+                "type": "text"
+            },
+            "LOG_OUT": {
+                "value": "Log out",
+                "type": "text"
+            },
+            "ADVANCED": {
+                "HEADING": {
+                    "value": "Advanced",
+                    "type": "text"
+                },
+                "DESCRIPTION": {
+                    "value": "Switch to Advanced Mode for enhanced technical insights and advanced features.",
+                    "type": "text"
+                }
+            },
+            "KNOWLEDGE_CENTRE": {
+                "value": "Resources",
+                "type": "text"
+            }
+        },
+        "DESKTOP":{
+            "MENU":{
+                "HEADING":{
+                    "value": "Menu",
+                    "type": "text"
+                },
+                "HOME": {
+                    "value": "Home",
+                    "type": "text"
+                },
+                "GET_STARTED": {
+                    "HEADING": {
+                        "value": "Get started",
+                        "type": "text"
+                    },
+                    "CREATE_A_COMMUNITY":{
+                        "HEADING":{
+                            "value": "Create a community",
+                            "type": "text"
+                        },
+                        "LOCATION":{
+                            "value": "Location",
+                            "type": "text"
+                        },
+                        "NUMBER_OF_BUILDINGS":{
+                            "value": "Nº of buildings",
+                            "type": "text"
+                        },
+                        "PROFILE":{
+                            "value": "Profile",
+                            "type": "text"
+                        }
+                    },
+                    "EXPLORE_MY_COMMUNITY":{
+                        "HEADING":{
+                            "value": "Explore your community",
+                            "type": "text"
+                        },
+                        "FIND":{
+                            "value": "Find",
+                            "type": "text"
+                        },
+                        "PREVIEW":{
+                            "value": "Preview",
+                            "type": "text"
+                        }
+                    },
+                    "CREATE_ALTERNATIVES":{
+                        "HEADING":{
+                            "value": "Create alternatives",
+                            "type": "text"
+                        },
+                        "GOAL":{
+                            "value": "Goal",
+                            "type": "text"
+                        },
+                        "RECOMMENDED_ACTIONS":{
+                            "value": "Recommended actions",
+                            "type": "text"
+                        }
+                    },
+                    "LEARN_AND_RESEARCH":{
+                        "value": "Learn and research",
+                        "type": "text"
+                    }
+                },
+                "FAQ": {
+                    "value": "FAQ",
+                    "type": "text"
+                },
+                "KNOWLEDGE_CENTRE": {
+                    "value": "Knowledge centre",
+                    "type": "text"
+                },
+                "ABOUT_THE_PROJECT": {
+                    "value": "About the project",
+                    "type": "text"
+                }
+            },
+            "MY_COMMUNITY":{
+                "HEADING":{
+                    "value": "Your community",
+                    "type": "text"
+                },
+                "SUMMARY": {
+                    "value": "Summary",
+                    "type": "text"
+                },
+                "ALTERNATIVES": {
+                    "value": "Alternatives",
+                    "type": "text"
+                },
+                "MAP": {
+                    "value": "Map",
+                    "type": "text"
+                },
+                "ACHIEVEMENTS": {
+                    "value": "Achievements",
+                    "type": "text"
+                },
+                "SETTINGS_&_MEMBERS": {
+                    "value": "Settings & members",
+                    "type": "text"
+                }
+            }
+        }
+    },
+    "LANGUAGE_MENU": {
+        "LANGUAGE": {
+            "value": "Language",
+            "type": "text"
+        },
+        "ENGLISH": {
+            "value": "English",
+            "type": "text"
+        },
+        "SPANISH": {
+            "value": "Spanish",
+            "type": "text"
+        },
+        "GERMAN": {
+            "value": "German",
+            "type": "text"
+        },
+        "ITALIAN": {
+            "value": "Italian",
+            "type": "text"
+        },
+        "SWEDISH": {
+            "value": "Swedish",
+            "type": "text"
+        },
+        "BASQUE": {
+            "value": "Basque",
+            "type": "text"
+        }
+    },
+    "LANDING": {
+        "DISPLAY": {
+            "value": "Discover the power of people working together",
+            "type": "text"
+        },
+        "DISPLAY_LOGGED": {
+            "value": "Welcome back to LocalRES!",
+            "type": "text"
+        },
+        "SUB_DISPLAY": {
+            "value": "What are the benefits? What are the best options for you? Create your energy community and figure it out!",
+            "type": "text"
+        },
+        "MAIN_CTA": {
+            "value": "Get started",
+            "type": "text"
+        },
+        "SECONDARY_CTA": {
+            "value": "See modules",
+            "type": "text"
+        },
+        "MODULES": {
+            "HEADING": {
+                "value": "Get what you really need",
+                "type": "text"
+            },
+            "SUBHEADING": {
+                "value": "Flexible tools for everyone",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Choose among the different modules depending on your interests",
+                "type": "text"
+            },
+            "BASIC": {
+                "HEADING": {
+                    "value": "Create a community",
+                    "type": "text"
+                }
+            },
+            "ADVANCED": {
+                "HEADING": {
+                    "value": "Advanced modelling",
+                    "type": "text"
+                }
+            },
+            "NETWORKS": {
+                "HEADING": {
+                    "value": "Network sizing",
+                    "type": "text"
+                }
+            },
+            "COMMUNITY": {
+                "HEADING": {
+                    "value": "Explore your community",
+                    "type": "text"
+                }
+            }
+        },
+        "COMMUNITIES": {
+            "HEADING": {
+                "value": "Explore your communities",
+                "type": "text"
+            },
+            "SUBHEADING": {
+                "value": "Communities",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Selext one of your existing communities and explore it",
+                "type": "text"
+            }
+        },
+        "SUCCESSFUL_STORIES": {
+            "HEADING": {
+                "value": "Learn from others",
+                "type": "text"
+            },
+            "SUBHEADING": {
+                "value": "Inspiring examples",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Get inspired by the experiences of other communities around Europe",
+                "type": "text"
+            }
+        },
+        "KNOWLEDGE_CENTRE": {
+            "HEADING": {
+                "value": "Dive deeper",
+                "type": "text"
+            },
+            "SUBHEADING": {
+                "value": "Knowledge centre",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Explore relevant resources and learn more about energy communities",
+                "type": "text"
+            },
+            "CTA": {
+                "value": "Access resources",
+                "type": "text"
+            }
+        },
+        "PRIVACY_POLICY": {
+            "value": "PRIVACY POLICY",
+            "type": "text"
+        },
+        "TERMS_AND_CONDITIONS": {
+            "value": "TERMS AND CONDITIONS",
+            "type": "text"
+        },
+        "NAME": {
+            "HEADING": {
+                "value": "What is the name of your community?",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Write the name of your energy community.",
+                "type": "text"
+            }
+        }
+    },
+    "ONBOARDING": {
+        "HEADING": {
+            "value": "Welcome! What would you like to do today?",
+            "type": "text"
+        },
+        "BODY": {
+            "value": "Access",
+            "type": "text"
+        },
+        "ADVANCED_LABEL": {
+            "value": "Advanced",
+            "type": "text"
+        },
+        "OPTIONS": {
+            "NEW_COMMUNITY": {
+                "value": "Create a community",
+                "type": "text"
+            },
+            "ACCESS_RESULTS": {
+                "value": "Explore your community",
+                "type": "text"
+            },
+            "CREATE_SCENARIOS": {
+                "value": "Create alternatives for your community",
+                "type": "text"
+            },
+            "ADVANCED_MODELLING": {
+                "value": "Develop a detailed model of your community",
+                "type": "text"
+            },
+            "NETWORK_SIZING": {
+                "value": "Size your community network (thermal or electrical)",
+                "type": "text"
+            },
+            "OTHER_OPTION": {
+                "value": "Something else",
+                "type": "text"
+            },
+            "LEARN_AND_RESEARCH": {
+                "value": "Learn and research",
+                "type": "text"
+            }
+        },
+        "OVERLAY": {
+            "HEADING": {
+                "value": "What are you looking for?",
+                "type": "text"
+            },
+            "DESCRIPTION": {
+                "value": "Write what you miss so we can work on it!",
+                "type": "text"
+            },
+            "PLACEHOLDER": {
+                "value": "Your suggestion",
+                "type": "text"
+            }
+        },
+        "ALERT":{
+            "NO_LOG_IN":{
+                "value": "You have to log in first in order to explore a community",
+                "type": "text"
+            }
+        },
+        "SEE_RESULTS": {
+            "CAPTION": {
+                "value": "Track and analyze energy usage and impact.",
+                "type": "text"
+            }
+        },
+        "CREATE_SCENARIOS": {
+            "CAPTION": {
+                "value": "Plan strategies for optimizing energy consumption and efficiency.",
+                "type": "text"
+            }
+        },
+        "ADVANCED_MODELLING": {
+            "CAPTION": {
+                "value": "Sophisticated modeling for optimizing energy dynamics within your community.",
+                "type": "text"
+            }
+        },
+        "NETWORK_SIZING": {
+            "CAPTION": {
+                "value": "Scale energy infrastructure to fit community needs efficiently.",
+                "type": "text"
+            }
+        }
+    },
+    "BASELINE": {
+        "LOCATION": {
+            "HEADING": {
+                "value": "Where is your community?",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Select in the map or search an address",
+                "type": "text"
+            },
+            "ALERT": {
+                "value": "In order to create your community, we need to know its location. Please, provide one to continue",
+                "type": "text"
+            },
+            "SEARCH_LOCATION": {
+                "value": "Search location",
+                "type": "text"
+            }
+        },
+        "SIZE": {
+            "BASIC": {
+                "HEADING": {
+                    "value": "How many buildings are there in your community?",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Select the number of members",
+                    "type": "text"
+                },
+                "LABEL": {
+                    "value": "buildings",
+                    "type": "text"
+                }
+            }
+        },
+        "ALERT": {
+            "QUIT": {
+                "HEADING": {
+                    "value": "Are you sure you want to quit?",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "If you do not finish this set of steps, your progress will be lost.",
+                    "type": "text"
+                }
+            },
+            "NO_PAGE": {
+                "HEADING": {
+                    "value": "Nothing to see here yet...",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "We are currently developing this page. Come back soon!",
+                    "type": "text"
+                }
+            },
+            "ERROR": {
+                "HEADING": {
+                    "value": "Ups!",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Page Not Found (Error 404)",
+                    "type": "text"
+                }
+            },
+            "LOG_IN": {
+                "HEADING": {
+                    "value": "Log in required",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "To access this section you must be logged in.",
+                    "type": "text"
+                },
+                "SUCCESS": {
+                    "value": "Successfully logged in",
+                    "type": "text"
+                },
+                "ERROR": {
+                    "value": "Incorrect Log in",
+                    "type": "text"
+                },
+                "ERROR_BODY": {
+                    "value": "Your account or password are incorrects.",
+                    "type": "text"
+                }
+            },
+            "KEEP_ADDING_DETAILS": {
+                "HEADING": {
+                    "value": "Keep adding details",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "You haven't gone through all the buildings of your community",
+                    "type": "text"
+                }
+            }
+        },
+        "USE": {
+            "HEADING": {
+                "value": "What is the main type of building in your community?",
+                "type": "text"
+            },
+            "SINGLE_FAMILY_HOUSES": {
+                "value": "Single family houses",
+                "type": "text"
+            },
+            "MULTI_FAMILY_HOUSES": {
+                "value": "Multi-family houses",
+                "type": "text"
+            },
+            "OFFICES": {
+                "value": "Offices",
+                "type": "text"
+            },
+            "APARTMENT_BLOCKS": {
+                "value": "Apartment blocks",
+                "type": "text"
+            },
+            "COMMERCIAL": {
+                "value": "Commercial",
+                "type": "text"
+            },
+            "PUBLIC": {
+                "value": "Public",
+                "type": "text"
+            }
+        },
+        "USER_PROFILE": {
+            "HEADING": {
+                "value": "What is the most common profile in your community?",
+                "type": "text"
+            },
+            "STUDENTS": {
+                "value": "Students",
+                "type": "text"
+            },
+            "ADULTS": {
+                "value": "Adults",
+                "type": "text"
+            },
+            "FAMILIES": {
+                "value": "Families",
+                "type": "text"
+            },
+            "RETIRED_PEOPLE": {
+                "value": "Retired people",
+                "type": "text"
+            },
+            "ADD_BUILDING": {
+                "value": "Add building",
+                "type": "text"
+            }
+        },
+        "LINK": {
+            "IMPROVE_ACCURACY_BY": {
+                "value": "Improve accuracy by",
+                "type": "text"
+            },
+            "SPECIFYING_FOR_EACH_BUILDING": {
+                "value": "specifying for each building",
+                "type": "text"
+            }
+        },
+        "ADVANCED": {
+            "BUILDING": {
+                "value": "Building",
+                "type": "text"
+            },
+            "OUT_OF": {
+                "value": "out of",
+                "type": "text"
+            },
+            "SELECT_BUILDING_HEADING": {
+                "value": "Click on the building you want now to specify",
+                "type": "text"
+            },
+            "USE": {
+                "value": "What type of building is it?",
+                "type": "text"
+            },
+            "USER_PROFILE_HEADING": {
+                "value": "What is the most common profile in this building?",
+                "type": "text"
+            },
+            "NEW_NAME": {
+                "value": "New name",
+                "type": "text"
+            },
+            "YEAR_HEADING": {
+                "value": "When was this building built?",
+                "type": "text"
+            },
+            "DWELLINGS_IN_THE_BUILDING": {
+                "HEADING": {
+                    "value": "How many dwellings are there in this building?",
+                    "type": "text"
+                },
+                "LABEL": {
+                    "value": "Dwellings",
+                    "type": "text"
+                }
+            },
+            "DWELLINGS_PARTICIPATING": {
+                "HEADING": {
+                    "value": "Which of those dwellings participate in the community?",
+                    "type": "text"
+                },
+                "LABEL": {
+                    "value": "Dwellings",
+                    "type": "text"
+                }
+            },
+            "OCCUPANTS": {
+                "HEADING": {
+                    "value": "What is the average number of occupants in each of these dwellings?",
+                    "type": "text"
+                },
+                "LABEL": {
+                    "value": "Average occupants",
+                    "type": "text"
+                }
+            },
+            "MEMBER": {
+                "HEADING": {
+                    "value": "Which members do have any dwellings in this building?",
+                    "type": "text"
+                },
+                "HINT": {
+                    "value": "You can create a new member in the option selector",
+                    "type": "text"
+                },
+                "CREATE_MEMBER": {
+                    "value": "Create member",
+                    "type": "text"
+                }
+            },
+            "INHERIT_PROPERTIES": {
+                "QUESTION": {
+                    "value": "Is this building similar than a previous one?",
+                    "type": "text"
+                },
+                "INHERIT": {
+                    "value": "Inherit properties",
+                    "type": "text"
+                },
+                "FROM": {
+                    "value": "Select a building",
+                    "type": "text"
+                },
+                "HINT": {
+                    "value": "This is the building from which properties are being inherited.",
+                    "type": "text"
+                },
+                "DONT_INHERIT": {
+                    "value": "Close",
+                    "type": "text"
+                }
+            },
+            "SLIDER": {
+                "1": {
+                    "value": "To 1945",
+                    "type": "text"
+                },
+                "2": {
+                    "value": "1945 - 1969",
+                    "type": "text"
+                },
+                "3": {
+                    "value": "1970 - 1979",
+                    "type": "text"
+                },
+                "4": {
+                    "value": "1980 - 1989",
+                    "type": "text"
+                },
+                "5": {
+                    "value": "1990 - 1999",
+                    "type": "text"
+                },
+                "6": {
+                    "value": "2000 - 2010",
+                    "type": "text"
+                },
+                "7": {
+                    "value": "From 2010",
+                    "type": "text"
+                }
+            }
+        },
+        "COMMUNITY_DEMO": {
+            "ADVICE": {
+                "value": "This is the community you have created. Save it to keep exploring!",
+                "type": "text"
+            }
+        },
+        "ACCESS_AS_A_MEMBER": {
+            "value": "Access as a member",
+            "type": "text"
+        }
+    },
+    "CREATE_SCENARIOS": {
+        "INTRO": {
+            "HEADING": {
+                "value": "Create a new scenario",
+                "type": "text"
+            },
+            "HEADING_2":{
+                "value": "Create a scenario",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Select an option to start creating",
+                "type": "text"
+            }
+        },
+        "ALERT":{
+            "NO_COMMUNITY":{
+                "HEADING":{
+                    "value": "You can’t create an alternative yet",
+                    "type": "text"
+                },
+                "BODY":{
+                    "value": "You have to create a community first",
+                    "type": "text"
+                }
+            }
+        },
+        "GOAL_MENU": {
+            "HEADING": {
+                "value": "What is the main goal of your alternative?",
+                "type": "text"
+            },
+            "BODY": {
+                "value": "Select one of the predefined options or create your own one",
+                "type": "text"
+            },
+            "MORE_RENEWABLE_ENERGY": {
+                "GOAL": {
+                    "value": "More renewables",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Transition to renewable energies for cleaner, sustainable energy solutions",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "HIGHER_EFFICIENCY": {
+                "GOAL": {
+                    "value": "Higher efficiency",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Optimize for sustainability and cost savings",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "SELF_SUFFICIENCY": {
+                "GOAL": {
+                    "value": "Self-sufficiency",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Reduce your dependency from external sources",
+                    "type": "text"
+                },
+                "ALERT": {
+                    "value": "Narrative caption",
+                    "type": "text"
+                },
+                "HEADING": {
+                    "value": "How much self-sufficiency would you like to achieve?",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "DECARBONISATION": {
+                "GOAL": {
+                    "value": "Decarbonisation of H&C",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Switch to electricity for greener home energy.",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "ELECTRIFICATION": {
+                "GOAL": {
+                    "value": "Electrification",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Switch to electricity for greener home energy.",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "E_MOBILITY": {
+                "GOAL": {
+                    "value": "Electric mobility",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Transitioning to electric vehicles for sustainable urban transportation solutions",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "OTHER": {
+                "GOAL": {
+                    "value": "Something else",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Your goal is not included among the previous ones",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            },
+            "GUIDED": {
+                "GOAL": {
+                    "value": "I am not sure",
+                    "type": "text"
+                },
+                "CAPTION": {
+                    "value": "Let us guide you to find out the best goal for you",
+                    "type": "text"
+                },
+                "BODY": {
+                    "value": "Body",
+                    "type": "text"
+                }
+            }
+        },
+        "RECOMMENDED_ACTIONS": {
+            "HEADING": {
+                "value": "Recommended actions for you",
+                "type": "text"
+            },
+            "DESCRIPTION": {
+                "value": "If there are any in which you are not interested, unselect them.",
+                "type": "text"
+            },
+            "REDUCTION_OF_DEMAND":{
+                "ACTION":{
+                    "value": "Reduction of demand",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "DEMAND_RESPONSE": {
+                "ACTION": {
+                    "value": "Demand-Response",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "SOLAR_FLEET": {
+                "ACTION": {
+                    "value": "Solar Fleet",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "WIND_OFFSHORE_FLEET": {
+                "ACTION": {
+                    "value": "Wind Offshore Fleet",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "HYDRO_FLEET": {
+                "ACTION": {
+                    "value": "Hydro Fleet",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "GEOTHERMAL_FLEET": {
+                "ACTION": {
+                    "value": "Geothermal Fleet",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "SOLAR_THERMAL": {
+                "ACTION": {
+                    "value": "Solar Thermal",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "BIOMASS_BOILER": {
+                "ACTION": {
+                    "value": "Biomass Boiler",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "GAS_BOILER": {
+                "ACTION": {
+                    "value": "Gas Boiler",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "HEAT_PUMP": {
+                "ACTION": {
+                    "value": "Heat Pump",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "GEOTHERMAL_HEAT": {
+                "ACTION": {
+                    "value": "Geothermal Heat",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "METHANISATION": {
+                "ACTION": {
+                    "value": "Methanisation",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "GAS_CHP": {
+                "ACTION": {
+                    "value": "Gas CHP (Combined Heat and Power)",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "BATTERY_STORAGE": {
+                "ACTION": {
+                    "value": "Battery/Storage",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "HEAT_STORAGE": {
+                "ACTION": {
+                    "value": "Heat Storage",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "GAS_STORAGE": {
+                "ACTION": {
+                    "value": "Gas Storage",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "CREATION_DHN": {
+                "ACTION": {
+                    "value": "Creation of DHN",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "CONEECTION_TO_DHN": {
+                "ACTION": {
+                    "value": "Connection to the DHN",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "DHN_SUPPLIER": {
+                "ACTION": {
+                    "value": "DHN Supplier",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "CHARGING_STATION": {
+                "ACTION": {
+                    "value": "Charging Station",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "GRID": {
+                "ACTION": {
+                    "value": "Grid",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "DC": {
+                "ACTION": {
+                    "value": "DC",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "ELECTRIC_HEATER": {
+                "ACTION": {
+                    "value": "Electric Heater",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "OTHER": {
+                "ACTION": {
+                    "value": "Other",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "OIL_BOILER": {
+                "ACTION": {
+                    "value": "Oil Boiler",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            },
+            "HYDROGEN": {
+                "ACTION": {
+                    "value": "Hydrogen",
+                    "type": "text"
+                },
+                "CAPTION":{
+                    "value": "Caption to be defined",
+                    "type": "text"
+                }
+            }
+        },
+        "PRIORITISE_BENEFITS": {
+            "HEADING": {
+                "value": "What do you want to prioritise?",
+                "type": "text"
+            },
+            "INDIVIDUAL": {
+                "value": "Individual benefits",
+                "type": "text"
+            },
+            "SHARED": {
+                "value": "Shared community benefits",
+                "type": "text"
+            }
+        }
+    },
+    "FAQ": {
+        "HEADING": {
+            "value": "FAQ",
+            "type": "text"
+        },
+        "Q1": {
+            "value": "What is this tool?",
+            "type": "text"
+        },
+        "A1": {
+            "value": "LocalRES Planning Tool is a web-based platform aimed at providing support to Energy Communities in the decision-making processes, both during preliminary phases of the creation of a community, and during the ideation of new actions within the community.",
+            "type": "text"
+        },
+        "Q2": {
+            "value": "Is this tool for you?",
+            "type": "text"
+        },
+        "A2": {
+            "value": "We hope it is! Given that LocalRES Planning Tool offers modules for cases when users do not have much data or a deep knowledge on energy, and for professional profiles or communities with an extensive amount of information, the tool can adapt to your particular case so that you always receive relevant inputs. But of course, the more data you provide, the higher the accuracy you will get!",
+            "type": "text"
+        },
+        "Q3": {
+            "value": "What if I do not know how to use it?",
+            "type": "text"
+        },
+        "A3": {
+            "value": "To get started with the LocalRES tool, simply go to the homepage and click on the Get Started button. From there, you'll be guided through an intuitive, step-by-step process. The tool is designed to be user-friendly and self-explanatory, so whether you're an expert or just exploring, you will find it easy to navigate and use. Each section provides clear instructions, making it simple to follow your desired path without requiring prior experience. Feel free to explore at your own pace!",
+            "type": "text"
+        }
+    },
+    "RESOURCES": {
+        "USEFUL_RESOURCES": {
+            "HEADING": {
+                "value": "Useful resources",
+                "type": "text"
+            },
+            "H1": {
+                "value": "EU Energy Communities Map",
+                "type": "text"
+            },
+            "D1": {
+                "value": "Discover energy communities in your area or in neighbouring countries.",
+                "type": "text"
+            },
+            "H2": {
+                "value": "Legal frameworks for EC",
+                "type": "text"
+            },
+            "D2": {
+                "value": "Discover how Member States have developed legal frameworks for energy communities.",
+                "type": "text"
+            },
+            "H3": {
+                "value": "Barriers and Action Drivers",
+                "type": "text"
+            },
+            "D3": {
+                "value": "Barriers and action drivers for the development of energy communities. The focus of this Report is to identify and assess different barriers and action drivers that impact the development of energy communities at national level in the context of European Union legislation.",
+                "type": "text"
+            },
+            "H4": {
+                "value": "EU Policy Map",
+                "type": "text"
+            },
+            "D4": {
+                "value": "It provides descriptive information on whether EU Member States have started developing a framework for energy communities.",
+                "type": "text"
+            },
+            "BADGE":{
+                "FINANCIAL": {
+                    "value": "Financial",
+                    "type": "text"
+                },
+                "GOVERNANCE": {
+                    "value": "Governance",
+                    "type": "text"
+                },
+                "LEGAL_POLITICAL": {
+                    "value": "Legal & Political",
+                    "type": "text"
+                },
+                "TECHNICAL": {
+                    "value": "Technical",
+                    "type": "text"
+                },
+                "SOCIAL": {
+                    "value": "Social",
+                    "type": "text"
+                },
+                "ENVIRONMENTAL": {
+                    "value": "Environmental",
+                    "type": "text"
+                },
+                "ENERGY_MARKETS": {
+                    "value": "Energy Markets",
+                    "type": "text"
+                },
+                "MOBILITY": {
+                    "value": "Mobility",
+                    "type": "text"
+                },
+                "SELF_CONSUMPTION": {
+                    "value": "Self-consumption",
+                    "type": "text"
+                },
+                "PLANNING": {
+                    "value": "Planning",
+                    "type": "text"
+                }
+            }
+        },
+        "DEMO_COMMUNITIES": {
+            "HEADING": {
+                "value": "Demo communities",
+                "type": "text"
+            },
+            "ISPASTER": {
+                "NAME": {
+                    "value": "Isp\u00e1ster",
+                    "type": "text"
+                },
+                "COUNTRY": {
+                    "value": "Spain",
+                    "type": "text"
+                }
+            },
+            "BERCHIDDA": {
+                "NAME": {
+                    "value": "Berchidda",
+                    "type": "text"
+                },
+                "COUNTRY": {
+                    "value": "Italy",
+                    "type": "text"
+                }
+            },
+            "OLLERSDORF": {
+                "NAME": {
+                    "value": "Ollersdorf",
+                    "type": "text"
+                },
+                "COUNTRY": {
+                    "value": "Austria",
+                    "type": "text"
+                }
+            }
+        },
+        "SOURCES": {
+            "HEADING": {
+                "value": "Relevant sources",
+                "type": "text"
+            }
+        },
+        "KNOWLEDGE_CENTRE": {
+            "HEADING": {
+                "value": "Knowledge centre",
+                "type": "text"
+            },
+            "DEMO_COMMUNITIES": {
+                "value": "Demo communities",
+                "type": "text"
+            }
+        },
+        "GLOSSARY": {
+            "HEADING": {
+                "value": "Glossary",
+                "type": "text"
+            },
+            "NAV_BAR": {
+                "ENERGY_COMMUNITIES": {
+                    "value": "Energy Communities",
+                    "type": "text"
+                },
+                "GOALS": {
+                    "value": "Goals",
+                    "type": "text"
+                },
+                "ACTIONS": {
+                    "value": "Actions",
+                    "type": "text"
+                }
+            },
+            "ENERGY_COMMUNITIES": {
+                "ENERGY_COMMUNITY": {
+                    "TERM": {
+                        "value": "Energy community",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A collaboration among individuals, households, or organizations working together to generate, manage, and use energy collectively, often employing renewable sources and advanced technologies for sustainability and efficiency.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Energy communities represent a collaborative effort among diverse stakeholders to collectively address energy challenges. They encompass a range of participants, from individual households to larger organizations, pooling resources and expertise to promote sustainable energy practices. By leveraging renewable energy sources and innovative technologies, energy communities aim to enhance resilience, reduce environmental impact, and foster local energy independence.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "D. C. Anderson, \"Community Energy,\" in *The Oxford Handbook of Energy and Society*, Oxford University Press, 2018.",
+                        "type": "text"
+                    }
+                },
+                "RENEWABLE_ENERGY": {
+                    "TERM": {
+                        "value": "Renewable Energy",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Energy derived from naturally replenishing resources, such as sunlight, wind, rain, tides, and geothermal heat, which are environmentally sustainable and have minimal impact on the climate.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Renewable energy sources offer a sustainable alternative to conventional fossil fuels, mitigating climate change and reducing dependency on finite resources. Solar, wind, hydro, and other renewable sources provide a reliable and clean energy supply, contributing to decarbonization efforts and promoting environmental stewardship. Advances in renewable energy technologies continue to drive down costs and expand deployment, making renewable energy a cornerstone of global efforts to transition to a low-carbon economy.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "IPCC, *Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change*, Cambridge University Press, 2021.",
+                        "type": "text"
+                    }
+                },
+                "MICROGRID": {
+                    "TERM": {
+                        "value": "Microgrid",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A localized group of electricity sources and loads that operate as a single controllable entity, often incorporating renewable energy sources, energy storage, and advanced control systems to provide resilient and efficient power supply to a specific area or community.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Microgrids offer a decentralized approach to energy generation and distribution, enhancing reliability and resilience by reducing reliance on centralized grid infrastructure. By integrating renewable energy sources like solar and wind with energy storage and smart controls, microgrids can optimize energy usage, minimize grid disruptions, and support critical services during emergencies. These self-sustaining systems enable communities to tailor energy solutions to their specific needs, fostering sustainability and energy independence.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "M. M. Adnan and H. H. Zeineldin, \"Microgrid: A Review of Technologies, Key Drivers, and Outstanding Issues,\" *Renewable and Sustainable Energy Reviews*, vol. 71, pp. 779-794, 2017.",
+                        "type": "text"
+                    }
+                },
+                "SMART_GRID": {
+                    "TERM": {
+                        "value": "Smart Grid",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "An electricity network that utilizes digital communication technology and advanced sensors to monitor and control the flow of electricity in real-time, enabling efficient energy management, grid optimization, and integration of renewable energy sources.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Smart grids represent a modernized approach to electricity distribution, leveraging digital technologies to enhance reliability, efficiency, and sustainability. By enabling bidirectional communication between utilities and consumers, smart grids facilitate dynamic pricing, demand response, and integration of distributed energy resources. Through real-time monitoring and analytics, smart grids optimize grid operations, reduce energy losses, and support the transition to a more flexible and resilient energy infrastructure.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "Madani, *Smart Grid Handbook*, John Wiley & Sons, 2016",
+                        "type": "text"
+                    }
+                },
+                "CARBON_FOOTPRINT": {
+                    "TERM": {
+                        "value": "Carbon Footprint",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The total amount of greenhouse gases, particularly carbon dioxide or CO2, emitted directly or indirectly by individuals, organizations, products, or activities, often measured in metric tons of CO2 equivalent.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Carbon footprint serves as a metric for quantifying the environmental impact of human activities, reflecting emissions from energy consumption, transportation, industrial processes, and land use changes. Energy communities prioritize reducing their carbon footprint through renewable energy adoption, energy efficiency measures, and sustainable practices to mitigate climate change and promote environmental stewardship.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "W. Moomaw et al., \"Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change,\" *Climate Change 2014: Mitigation of Climate Change*, Cambridge University Press, 2014.",
+                        "type": "text"
+                    }
+                },
+                "ALTERNATIVE": {
+                    "TERM": {
+                        "value": "Alternative",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A set of transformation actions and restrictions potentially implemented in a community, typically oriented towards achieving specific goals, such as self-sufficiency or emissions reduction, impacting one or more areas of the energy system.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "In the context of energy planning tools, alternatives encompass a range of strategies and interventions aimed at optimizing energy systems and achieving desired outcomes. These may include deploying new renewable energy technologies, enhancing energy efficiency measures, or implementing demand-side management initiatives. By evaluating various alternatives, communities can identify the most effective pathways towards their energy goals, balancing economic, environmental, and social considerations.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "N. Bird et al., \"How to Use This Guidance,\" in *Greenhouse Gas Protocol: Product Life Cycle Accounting and Reporting Standard*, World Resources Institute, 2011.",
+                        "type": "text"
+                    }
+                },
+                "MEMBER": {
+                    "TERM": {
+                        "value": "Member",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "An individual, household, business, or organization actively participating in an energy community, contributing to collective efforts and objectives, such as energy generation, consumption, conservation, or advocacy.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Members play a crucial role in energy communities, engaging in activities ranging from renewable energy generation and energy efficiency measures to community outreach and policy advocacy. By collaborating with other members and stakeholders, they contribute to the collective goals of the community, promoting sustainable energy practices, and driving positive change in the energy sector.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "D. Toke, \"Making Community Energy Sustainable,\" *Energy Policy*, vol. 63, pp. 782-785, 2013.",
+                        "type": "text"
+                    }
+                },
+                "SINGLE_FAMILY_HOUSE": {
+                    "TERM": {
+                        "value": "Single-family house",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A residential dwelling composed of a single household or family unit.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Single-family houses represent a common housing typology, typically occupied by one family or household. These residences have their own distinct energy needs and consumption patterns, influencing energy planning and resource allocation within energy communities. Strategies for energy efficiency, renewable energy adoption, and demand-side management may vary depending on the characteristics and behaviors of occupants in single-family houses, highlighting the importance of tailored solutions for diverse housing types.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "U.S. Department of Energy, \"Building America Best Practices Series: Volume 12. Energy Renovations\u2014Single-Family Homes,\" U.S. Department of Energy, 2009.",
+                        "type": "text"
+                    }
+                },
+                "MULTI_FAMILY_HOUSE": {
+                    "TERM": {
+                        "value": "Multi-family house",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A residential building composed of several households or families within a shared structure.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Multi-family houses accommodate multiple households within a single building, presenting unique challenges and opportunities for energy management. Shared spaces, utilities, and common areas require tailored approaches to energy efficiency, renewable energy integration, and tenant engagement. Strategies for energy optimization in multi-family housing may include energy-efficient building design, submetering, and community-based initiatives to promote sustainable living practices among residents.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. Pandey, \"Energy Management in Multi-Family Housing: Challenges and Opportunities,\" *Energy Procedia*, vol. 90, pp. 283-291, 2016.",
+                        "type": "text"
+                    }
+                },
+                "APARTMENT BLOCK": {
+                    "TERM": {
+                        "value": "Apartment block",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A multi-story residential building comprising multiple individual apartments or units, often housing several households or tenants within a single structure.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Apartment blocks represent a dense form of urban housing, with multiple units sharing common facilities and infrastructure. Energy planning for apartment blocks involves addressing the complex interactions between individual units, common areas, and building systems to optimize energy performance and enhance comfort for occupants. Measures such as energy-efficient lighting, heating, and cooling systems, as well as tenant education and engagement, play a crucial role in reducing energy consumption and promoting sustainability in apartment block communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "S. Rezgui et al., \"Energy Efficiency in Residential Buildings: A Review of Current Researches,\" *Energy and Buildings*, vol. 115, pp. 308-315, 2016.",
+                        "type": "text"
+                    }
+                },
+                "OFFICE": {
+                    "TERM": {
+                        "value": "Office",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Non-residential spaces used for professional activities, business operations, or organizational functions, which may require heating, cooling, lighting, and electricity supply.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Offices are commercial buildings designed to accommodate various business activities, from administrative tasks to client meetings and collaborative workspaces. Energy management in office buildings focuses on optimizing comfort, productivity, and operational efficiency while minimizing environmental impact. Strategies for energy efficiency and sustainability may include efficient HVAC systems, advanced lighting controls, building automation, and employee engagement programs to promote energy-conscious behavior.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "U.S. Department of Energy, \"Energy Management Strategies for Office Buildings,\" U.S. Department of Energy, 2019.",
+                        "type": "text"
+                    }
+                },
+                "COMMERCIAL": {
+                    "TERM": {
+                        "value": "Commercial",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Non-residential properties or establishments engaged in business, trade, or retail activities, including shops, restaurants, malls, and other commercial enterprises.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Commercial properties encompass a diverse range of businesses and services, each with unique energy requirements and consumption patterns. Energy management strategies for commercial buildings aim to enhance operational efficiency, reduce costs, and minimize environmental impact. Measures such as energy-efficient lighting, heating, and cooling systems, building automation, and occupant behavior modification programs contribute to sustainability and profitability in commercial enterprises.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "R. Shrestha et al., \"Energy Management in Commercial Buildings: A Review of Current Researches,\" *Energy and Buildings*, vol. 159, pp. 331-344, 2018.",
+                        "type": "text"
+                    }
+                },
+                "PUBLIC": {
+                    "TERM": {
+                        "value": "Public",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Non-residential public spaces or buildings such as hospitals, town halls, and schools.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Public buildings serve essential functions in communities, providing healthcare, education, governance, and social services. Energy management in public buildings focuses on ensuring reliable, efficient, and sustainable operations to meet the needs of citizens while minimizing resource consumption and environmental impact. Strategies may include energy-efficient building design, renewable energy integration, and community engagement initiatives to promote energy awareness and conservation.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "C. Reinhart et al., \"Energy-Efficient Design and Operation of Public Buildings: A Review of Current Researches,\" *Energy and Buildings*, vol. 170, pp. 179-191, 2018.",
+                        "type": "text"
+                    }
+                },
+                "NET_METERING": {
+                    "TERM": {
+                        "value": "Net Metering",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A billing mechanism that allows energy community members to receive credits for excess electricity generated by their renewable energy systems, which is fed back into the grid, offsetting their electricity consumption during periods of low generation.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Net metering enables energy community members to utilize their renewable energy systems more efficiently by allowing them to offset their electricity bills with excess generation. This encourages investment in renewable energy technologies such as solar panels and promotes distributed generation, contributing to grid stability and reducing reliance on traditional fossil fuel-based power plants.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "D. S. Kirschen and G. Strbac, *Fundamentals of Power System Economics*, John Wiley & Sons, 2004.",
+                        "type": "text"
+                    }
+                },
+                "ENERGY_STORAGE": {
+                    "TERM": {
+                        "value": "Energy Storage",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Technologies and systems used to store energy for later use, including batteries, pumped hydro storage, compressed air energy storage, and thermal storage, which play a crucial role in balancing supply and demand in energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Energy storage serves as a key enabler of renewable energy integration, providing flexibility and resilience to energy systems by storing surplus energy when generation exceeds demand and releasing it during periods of high demand or low generation. By buffering intermittent renewable sources and optimizing energy use, storage technologies enhance grid stability, reduce reliance on fossil fuels, and support the transition to a sustainable energy future.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "P. Denholm and R. M. Margolis, \"Grid Integration of Renewable Energy: Flexibility, Innovation, and Experience,\" *Renewable and Sustainable Energy Reviews*, vol. 39, pp. 827-845, 2014.",
+                        "type": "text"
+                    }
+                },
+                "PEER-TO-PEER-ENERGY-TRADING": {
+                    "TERM": {
+                        "value": "Peer-to-Peer Energy Trading",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A decentralized energy trading system that allows energy community members to buy and sell excess electricity directly to each other, typically facilitated by blockchain technology, enabling more efficient utilization of renewable energy resources and fostering community resilience.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Peer-to-peer energy trading empowers energy community members to directly participate in the energy market, enabling them to monetize their surplus energy and optimize their consumption patterns. By leveraging blockchain technology for transparent and secure transactions, peer-to-peer trading enhances market efficiency, promotes renewable energy adoption, and strengthens community ties, creating a more resilient and sustainable energy ecosystem.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. J. Conejo et al., \"Electricity Markets with Increasing Levels of Renewable Generation: Structure, Operation, Agent-Based Modeling, and Emerging Designs,\" *Proceedings of the IEEE*, vol. 105, no. 7, pp. 1343-1371, 2017.",
+                        "type": "text"
+                    }
+                },
+                "VPP": {
+                    "TERM": {
+                        "value": "Virtual Power Plant (VPP)",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "An aggregated network of distributed energy assets, such as solar panels, wind turbines, and batteries, managed centrally to provide grid services, stabilize electricity supply, and optimize energy trading within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Virtual power plants leverage distributed energy resources to create a virtualized, flexible power generation and management system. By coordinating and optimizing the operation of diverse assets, VPPs enhance grid stability, support renewable energy integration, and enable efficient energy trading. Through advanced control algorithms and real-time monitoring, VPPs enhance grid reliability, reduce system costs, and empower energy communities to actively participate in energy markets.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. G. Bakirtzis et al., \"Virtual Power Plants: A Review and a New Concept,\" *IEEE Transactions on Power Systems*, vol. 33, no. 2, pp. 1308-1319, 2018.",
+                        "type": "text"
+                    }
+                },
+                "EMS": {
+                    "TERM": {
+                        "value": "Energy Management System (EMS)",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Software platforms or tools used by energy communities to monitor, control, and optimize energy consumption, generation, and storage assets, enabling efficient resource allocation, cost savings, and environmental sustainability.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Energy management systems provide comprehensive visibility and control over energy assets, allowing communities to optimize their energy usage, reduce costs, and minimize environmental impact. By integrating data analytics, predictive modeling, and automation, EMS platforms enable real-time decision-making and proactive energy management strategies. These systems empower energy communities to achieve their sustainability goals, improve operational efficiency, and enhance grid resilience in a rapidly evolving energy landscape.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "J. K. Kok et al., \"Energy Management Systems: State of the Art and Emerging Trends,\" *IEEE Transactions on Industrial Informatics*, vol. 13, no. 4, pp. 1774-1785, 2017.",
+                        "type": "text"
+                    }
+                },
+                "GRID-INDEPENDENCE": {
+                    "TERM": {
+                        "value": "Grid independence",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The ability of energy communities to operate autonomously from the main electricity grid by relying on locally generated renewable energy, energy storage, and demand-side management strategies to meet their energy needs and enhance resilience against grid disruptions.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Grid independence represents a strategic goal for energy communities seeking to enhance self-reliance and resilience in the face of disruptions to the centralized grid. By integrating renewable energy sources, energy storage, and demand-side management techniques, communities can reduce dependency on external electricity suppliers and mitigate the impacts of grid outages or supply disruptions. Grid-independent communities promote energy sovereignty, local economic development, and environmental sustainability by leveraging decentralized energy resources.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "S. Ahmadi et al., \"Resilient and Sustainable Community Microgrids for Enhancing Local Energy Security,\" *Sustainable Cities and Society*, vol. 38, pp. 294-308, 2018.",
+                        "type": "text"
+                    }
+                },
+                "ENERGY-EFFICIENCY": {
+                    "TERM": {
+                        "value": "Energy efficiency",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The reduction and optimization of energy consumption through the implementation of technological advancements, behavior changes, and energy management; aimed at minimizing waste, lowering costs, and mitigating environmental impacts.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Energy efficiency initiatives focus on maximizing the output of energy services while minimizing input energy consumption. By implementing energy-efficient technologies, improving operational practices, and raising awareness about energy conservation, communities can reduce energy waste, lower utility bills, and decrease their environmental footprint. Energy efficiency measures contribute to energy security, economic competitiveness, and environmental sustainability by reducing greenhouse gas emissions and reliance on finite energy resources.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "P. Bertoldi and A. Atanasiu, \"Energy Efficiency Indicators: Essentials for Policy Making,\" *Energy Policy*, vol. 37, no. 12, pp. 4679-4688, 2009.",
+                        "type": "text"
+                    }
+                },
+                "DATA-ANALYTICS": {
+                    "TERM": {
+                        "value": "Data Analytics",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The process of collecting, analyzing, and interpreting data generated by energy infrastructure, consumer behavior, and environmental factors within energy communities, to derive actionable insights, optimize energy systems, and improve decision-making processes.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Data analytics enable energy communities to leverage large volumes of data to gain valuable insights into energy consumption patterns, demand fluctuations, and system performance. By applying advanced analytics techniques such as machine learning and predictive modeling, communities can optimize energy usage, identify efficiency opportunities, and anticipate future energy needs. Data-driven decision-making enhances energy planning, resource allocation, and operational efficiency, enabling communities to achieve their energy goals more effectively.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "R. S. Wadhwa and S. K. Jain, \"Data Analytics for Smart Energy Management: A Survey,\" *Renewable and Sustainable Energy Reviews*, vol. 66, pp. 767-785, 2016.",
+                        "type": "text"
+                    }
+                },
+                "CONTEXT": {
+                    "TERM": {
+                        "value": "Context",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Representation of the state of the energy system of a community at given conditions, including hypotheses, assets, etc., and which can describe either the current community energy system, or a projected scenario. The baseline scenario is considered as the current context.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Contextual information forms the basis for energy planning and decision-making within communities, providing a comprehensive understanding of the current state of the energy system and potential future scenarios. By capturing key parameters such as energy assets, consumption patterns, and environmental factors, context enables stakeholders to evaluate the impacts of various strategies and interventions on the energy landscape. Effective contextualization facilitates informed decision-making, enhances transparency, and supports consensus-building among community members and stakeholders.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. Grubler et al., \"Contextualizing Technical Change: A Reassessment of the Multi-Level Perspective in Transition Research,\" *Research Policy*, vol. 45, no. 4, pp. 799-819, 2016.",
+                        "type": "text"
+                    }
+                },
+                "DELIVERED_ENERGY": {
+                    "TERM": {
+                        "value": "Delivered energy",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Energy, expressed per energy carrier, supplied to the technical building systems through the assessment boundary, to satisfy the uses considered or to produce the exported energy (ISO, 2017). Delivered energy is also known as \"final energy.\"",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Delivered energy represents the energy consumed by end-use devices and systems within buildings or facilities, reflecting the actual energy delivered to meet specific requirements or perform desired functions. This metric accounts for losses during energy transmission, distribution, and conversion processes, providing a more accurate assessment of energy consumption and efficiency. Understanding delivered energy enables communities to identify opportunities for energy savings, optimize system performance, and prioritize investments in energy-efficient technologies and practices.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "ISO 52000-1:2017, \"Energy Performance of Buildings - Overarching EPB Assessment - Part 1: General Framework.\" International Organization for Standardization, 2017.",
+                        "type": "text"
+                    }
+                },
+                "DELIVERY_NODE": {
+                    "TERM": {
+                        "value": "Delivery node",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Interconnection of assets through the energy network.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Delivery nodes serve as crucial points of connection within the energy network, facilitating the transfer of energy between different assets such as generation facilities, storage systems, and consumption points. These nodes play a vital role in ensuring efficient energy distribution and management, allowing for the optimization of energy flows and the balancing of supply and demand within energy communities. By strategically locating delivery nodes and enhancing their interoperability, communities can improve grid reliability, resilience, and performance.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. Abbasi et al., \"Smart Delivery Nodes: A Key Enabler for Distribution Networks of the Future,\" *IEEE Transactions on Smart Grid*, vol. 10, no. 4, pp. 3984-3992, 2019.",
+                        "type": "text"
+                    }
+                },
+                "ENERGY_ASSET": {
+                    "TERM": {
+                        "value": "Energy asset",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Or simply called asset; is every element of the energy system (constituting the REC context) that directly interacts with energy flows including generation, demand, storage and networks, and has specific techno-economic parameters.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Energy assets encompass a wide range of components within the energy system, including generation facilities, storage systems, transmission and distribution networks, and demand-side management technologies. These assets play integral roles in energy production, distribution, and consumption, shaping the overall performance and resilience of energy communities. Effective management and optimization of energy assets are essential for achieving energy goals such as sustainability, reliability, and cost-effectiveness, requiring careful consideration of techno-economic parameters and system dynamics.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "F. Bouffard et al., \"Optimal Management of Energy Storage Systems in Power Systems,\" in *Handbook of Electrical Power System Dynamics: Modeling, Stability, and Control*, John Wiley & Sons, 2013.",
+                        "type": "text"
+                    }
+                },
+                "ENERGY_SYSTEM": {
+                    "TERM": {
+                        "value": "Energy system",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Set of elements oriented to the provision of services related to energy, which include different assets for energy production, storage, transmission or consumption.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "The energy system encompasses a complex network of interconnected elements designed to meet the energy needs of society. This includes a diverse array of assets involved in energy production, storage, transmission, and consumption, as well as supporting infrastructure and technologies. The energy system operates to deliver essential energy services such as electricity, heating, and transportation, playing a fundamental role in supporting economic activity, social well-being, and environmental sustainability. Effective management and optimization of the energy system are essential for ensuring reliability, resilience, and sustainability in a rapidly evolving energy landscape.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "M. R. Alam et al., \"Towards Smart and Sustainable Energy Systems: A Review of Market and Technology Trends,\" *Renewable and Sustainable Energy Reviews*, vol. 60, pp. 841-852, 2016.",
+                        "type": "text"
+                    }
+                },
+                "KPI": {
+                    "TERM": {
+                        "value": "KPI (Key Performance Indicator)",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "It is a synthetic piece of information of the energy system performance that allows assessing and comparing scenarios. The information a KPI can offer can be related to energy volume, energy costs, greenhouse gas (GHG) emissions or sustainability measures. Two different sets of KPIs will be available within the Planning Tool: one for expert users, and one for citizens users, more user friendly.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Key performance indicators serve as critical metrics for evaluating the performance and effectiveness of energy systems and associated interventions. These indicators provide actionable insights into various aspects of system operation, including energy production, consumption, costs, emissions, and sustainability. By tracking and analyzing KPIs, stakeholders can assess the impacts of different strategies, identify areas for improvement, and make informed decisions to optimize energy system performance. Tailoring KPIs to different user groups ensures that relevant information is provided in a format that meets the needs and preferences of diverse stakeholders, promoting transparency, accountability, and engagement in energy planning processes.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "D. E. Hussey and A. T. Hussey, Business in Action, Pearson Education Limited, 2019.",
+                        "type": "text"
+                    }
+                },
+                "MODELLING": {
+                    "TERM": {
+                        "value": "Modelling",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Process which involves using a functional block within the Planning Tool to facilitate the design of long-term scenarios by enabling users to describe how a system evolves over time, rather than focusing solely on its final state. This process typically involves defining and implementing a series of transformation actions that represent changes within the system over time.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Modelling plays a crucial role in energy planning by providing a framework for understanding and simulating the dynamics of complex energy systems. Through modelling, stakeholders can explore various scenarios, assess the impacts of different policies and interventions, and make informed decisions to achieve desired energy outcomes. By capturing the interactions between different system components and stakeholders, modelling enables stakeholders to anticipate future trends, identify potential challenges, and develop strategies to enhance system resilience and sustainability.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "P. P. Yepes et al., Modelling and Simulation of Energy Systems: A Review, Renewable and Sustainable Energy Reviews, vol. 112, pp. 332-345, 2019.",
+                        "type": "text"
+                    }
+                },
+                "NETWORK_SIZING": {
+                    "TERM": {
+                        "value": "Network sizing",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Network sizing in energy communities involves determining optimal infrastructure sizes and configurations based on supplied loads and demands. It encompasses designing electrical grids, substations, storage, and thermal networks, to ensure efficient cable and pipeline dimensions for optimal performance.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Network sizing is a critical aspect of energy infrastructure planning, ensuring that the distribution and transmission networks are appropriately sized to meet the needs of energy communities. By accurately sizing networks, communities can minimize investment costs, reduce energy losses, and enhance system reliability and resilience. Advanced techniques such as optimization algorithms and predictive modelling are employed to determine the optimal sizing of network components, considering factors such as demand patterns, load growth, and future energy scenarios. Effective network sizing contributes to the efficient operation and management of energy systems, supporting sustainable development and resilience in energy communities. ",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "H. M. A. Shayan et al., A Comprehensive Review on Optimal Network Sizing for Energy Communities, Renewable and Sustainable Energy Reviews, vol. 139, p. 110679, 2021.",
+                        "type": "text"
+                    }
+                },
+                "PLANNING_TOOL": {
+                    "TERM": {
+                        "value": "Planning tool",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Digital instrument which allows defining the energy system of a community (existing, future or hypothetical) and the evaluation of scenarios and transformation actions oriented to ultimately achieve the local goals and needs. It is composed of different modules and functional blocks and aims at constituting a support tool for communities and citizens in the decision-making processes associated with the constitution and design of an energy community, therefore enabling the active participation of citizens and communities in the energy transformation of their local area. Additionally, the Planning Tool will be a valuable element to inform and increase awareness associated with energy and sustainability in local communities. The Planning Tool constitutes one of the main outcomes of the LocalRES project.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "The Planning Tool serves as a comprehensive platform for energy community stakeholders to collaboratively design, evaluate, and implement energy strategies and initiatives. By providing access to relevant data, analytical tools, and simulation capabilities, the Planning Tool empowers communities to make informed decisions about their energy future. Through scenario analysis and performance evaluation, stakeholders can assess the potential impacts of different actions and interventions, identify optimal pathways for achieving local energy goals, and engage in participatory decision-making processes. The Planning Tool facilitates transparency, accountability, and stakeholder engagement, supporting the transition towards sustainable and resilient energy systems at the local level. ",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "S. V. Gonz\u00e1lez et al., A Review of Decision Support Tools for Sustainable Urban Energy Planning, Renewable and Sustainable Energy Reviews, vol. 116, p. 109414, 2019.",
+                        "type": "text"
+                    }
+                }
+            },
+            "GOALS": {
+                "MORE_RENEWABLES": {
+                    "TERM": {
+                        "value": "More renewables",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Increasing the proportion of renewable energy sources, such as solar, wind, and hydro, in the energy mix of a community. This goal aims to reduce reliance on fossil fuels, mitigate environmental impact, and promote sustainability within the community's energy supply.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "The integration of more renewables into the energy mix is a key strategy for transitioning towards a sustainable and low-carbon energy future. By harnessing abundant and environmentally friendly energy sources such as solar, wind, and hydro, communities can reduce greenhouse gas emissions, enhance energy security, and promote economic development. Increasing the share of renewables also fosters innovation, job creation, and resilience in energy systems, while reducing dependence on finite fossil fuel resources and volatile energy markets. Embracing more renewables aligns with global efforts to address climate change, improve air quality, and build a more sustainable and equitable energy landscape.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "R. Wiser and M. Bolinger, \"Empirical Trends in Local-Level Renewable Energy Deployment,\" *The Electricity Journal*, vol. 33, no. 9, pp. 50-60, 2020.",
+                        "type": "text"
+                    }
+                },
+                "HIGHER_EFFICIENCY": {
+                    "TERM": {
+                        "value": "Higher efficiency",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Optimizing energy use and infrastructure to minimize waste and maximize output. This goal involves implementing technologies and practices to improve energy production, distribution, and consumption, leading to reduced costs, environmental impact, and resource usage.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Higher efficiency is a cornerstone of sustainable energy systems, enabling communities to achieve more with less. By adopting energy-efficient technologies, improving operational practices, and promoting behavioral changes, communities can reduce energy waste, lower energy bills, and enhance system performance. Higher efficiency measures contribute to economic competitiveness, environmental sustainability, and energy security, while also fostering innovation and job creation in the clean energy sector. Embracing higher efficiency aligns with global efforts to mitigate climate change, enhance resource efficiency, and build resilient communities that thrive in a rapidly changing energy landscape.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "M. Santamouris, \"Regulating the Urban Climate: A Tool for Mitigating Climate Change,\" *Energy and Buildings*, vol. 39, no. 7, pp. 821-825, 2007.",
+                        "type": "text"
+                    }
+                },
+                "SELF_SUFFICIENCY": {
+                    "TERM": {
+                        "value": "Self-sufficiency",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Generating and managing enough energy locally to meet the community's needs without relying heavily on external sources. It involves optimizing renewable energy production, storage, and distribution to ensure resilience, reliability, and independence in energy supply.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Self-sufficiency represents a strategic goal for energy communities seeking to enhance their autonomy and sustainability. By leveraging local renewable energy resources and implementing energy-efficient technologies, communities can reduce dependence on centralized energy providers and minimize exposure to external energy shocks. Achieving self-sufficiency promotes energy security, economic resilience, and environmental stewardship, while empowering communities to take control of their energy destiny. Through integrated planning and community engagement, self-sufficient communities can build resilient energy systems that meet local needs and contribute to a more sustainable and equitable energy future.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "D. M. Kammen and K. N. Tsao, \"The Technical, Geographical, and Economic Feasibility for Solar Energy to Supply the Energy Needs of the US,\" *Energy Policy*, vol. 29, no. 11, pp. 1021-1031, 2001.",
+                        "type": "text"
+                    }
+                },
+                "DECARBONISATION": {
+                    "TERM": {
+                        "value": "Decarbonisation of H&C",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Generating and managing enough energy locally to meet the community's needs without relying heavily on external sources. It involves optimizing renewable energy production, storage, and distribution to ensure resilience, reliability, and independence in energy supply.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Self-sufficiency represents a strategic goal for energy communities seeking to enhance their autonomy and sustainability. By leveraging local renewable energy resources and implementing energy-efficient technologies, communities can reduce dependence on centralized energy providers and minimize exposure to external energy shocks. Achieving self-sufficiency promotes energy security, economic resilience, and environmental stewardship, while empowering communities to take control of their energy destiny. Through integrated planning and community engagement, self-sufficient communities can build resilient energy systems that meet local needs and contribute to a more sustainable and equitable energy future.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "D. M. Kammen and K. N. Tsao, \"The Technical, Geographical, and Economic Feasibility for Solar Energy to Supply the Energy Needs of the US,\" *Energy Policy*, vol. 29, no. 11, pp. 1021-1031, 2001.",
+                        "type": "text"
+                    }
+                },
+                "ELECTRIFICATION": {
+                    "TERM": {
+                        "value": "Electrification",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Shifting energy consumption from fossil fuels to electricity, particularly in transportation and heating, to improve environmental sustainability and energy efficiency within communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Electrification involves transitioning energy usage from conventional fossil fuels to electricity, primarily in sectors such as transportation and heating. This process aims to reduce reliance on carbon-intensive fuels and enhance energy efficiency by leveraging cleaner and more versatile electric power. In transportation, electrification entails the widespread adoption of electric vehicles (EVs), while in heating, it involves replacing fossil fuel-based systems with electric heat pumps or other electric heating technologies. Electrification initiatives support decarbonization efforts, promote renewable energy integration, and contribute to climate change mitigation strategies.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. L\u00f3pez-Pe\u00f1a et al., \"Economic and Environmental Analysis of Electrification Strategies in Energy Communities,\" *Applied Energy*, vol. 282, p. 116101, 2021.",
+                        "type": "text"
+                    }
+                },
+                "E_MOBILITY": {
+                    "TERM": {
+                        "value": "Electric Mobility",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Encouraging the use of electric vehicles (EVs) to decrease reliance on fossil fuels and reduce carbon emissions in transportation. This involves establishing EV charging infrastructure and promoting EV adoption for sustainable mobility solutions within communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Electric mobility refers to the adoption of electric vehicles (EVs) powered by electricity instead of traditional fossil fuels. It aims to mitigate greenhouse gas emissions and air pollution associated with transportation. EVs utilize rechargeable batteries or fuel cells to store and convert electrical energy into motion, offering a cleaner alternative to internal combustion engine vehicles. Electric mobility initiatives involve deploying EV charging stations, incentivizing EV purchases, and integrating EVs into urban transportation systems, contributing to energy diversification and environmental sustainability.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "M. L. Duan et al., \"Electric Vehicle Charging Infrastructure Planning for Energy Communities Considering Integration with Renewable Energy Resources,\" *IEEE Transactions on Sustainable Energy*, vol. 11, no. 2, pp. 1137-1149, 2020.",
+                        "type": "text"
+                    }
+                },
+                "SOMETHING_ELSE": {
+                    "TERM": {
+                        "value": "Something else",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Your goal is not included among the previous ones",
+                        "type": "text"
+                    }
+                },
+                "NOT_SURE": {
+                    "TERM": {
+                        "value": "I am not sure",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Let us guide you to find out the best goal for you",
+                        "type": "text"
+                    }
+                }
+            },
+            "ACTIONS": {
+                "REDUCTION_OF_DEMAND": {
+                    "TERM": {
+                        "value": "Reduction of Demand",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The practice of decreasing energy consumption through efficiency improvements, behavioral changes, and smart technology adoption to minimize overall energy demand within communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Demand reduction involves implementing measures to lower energy consumption levels and optimize energy use within communities. This includes deploying energy-efficient technologies, implementing demand-side management programs, and promoting energy conservation practices. By reducing energy demand, communities can lower energy costs, mitigate environmental impacts, and alleviate strain on energy infrastructure. Demand reduction strategies contribute to energy security, climate change mitigation, and resource conservation efforts, fostering sustainable and resilient communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "J. F. Wen et al., \"Demand Reduction Strategies for Residential Energy Communities: A Review,\" *Energy and Buildings*, vol. 229, p. 110662, 2020.",
+                        "type": "text"
+                    }
+                },
+                "DEMAND_RESPONSE": {
+                    "TERM": {
+                        "value": "Demand-Response",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A strategy to adjust energy consumption in response to supply conditions, grid constraints, or price signals, typically through automated systems or incentives to shift or curtail electricity usage during peak periods or low renewable energy generation.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Demand-response (DR) refers to the capability of electricity consumers to adjust their energy usage in response to external signals or incentives, such as changes in electricity prices, grid reliability concerns, or renewable energy availability. DR programs enable consumers to modify their electricity consumption patterns through automated controls, smart devices, or manual interventions to align with system needs or economic incentives. By optimizing energy use in real-time, DR enhances grid flexibility, reduces peak demand, and supports the integration of renewable energy resources, contributing to system reliability, efficiency, and sustainability.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "M. H. Abdelgalil et al., \"Demand Response in Energy Communities: A Comprehensive Review,\" *Renewable and Sustainable Energy Reviews*, vol. 133, p. 110285, 2020.",
+                        "type": "text"
+                    }
+                },
+                "SOLAR_FLEET": {
+                    "TERM": {
+                        "value": "Solar Fleet",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A collection of solar photovoltaic (PV) systems deployed across multiple locations within an energy community, collectively generating electricity from sunlight to meet local energy demand.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A solar fleet comprises interconnected solar photovoltaic (PV) installations distributed across diverse locations within an energy community, generating electricity from sunlight through photovoltaic conversion. These installations may include rooftop solar panels, ground-mounted arrays, or solar canopies installed on parking lots or open spaces. The combined output of multiple solar PV systems forms a solar fleet, contributing to the community's renewable energy generation capacity and reducing reliance on grid-supplied electricity. Solar fleets enhance energy self-sufficiency, mitigate carbon emissions, and promote local renewable energy production, fostering energy independence and resilience.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "J. Kaldellis and S. Kapsali, \"A Review of European Solar Fleet Capacity Factors for Community Energy Applications,\" *Solar Energy*, vol. 212, pp. 96-109, 2020.",
+                        "type": "text"
+                    }
+                },
+                "WIND_OFFSHORE_FLEET": {
+                    "TERM": {
+                        "value": "Wind Offshore Fleet",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A group of offshore wind turbines connected to the electricity grid, typically located in bodies of water such as oceans or lakes, harnessing wind energy to generate electricity for consumption within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A wind offshore fleet comprises interconnected offshore wind turbines deployed in marine environments, such as oceans, seas, or large lakes, to harness wind energy and convert it into electricity. These turbines are strategically positioned offshore to capitalize on strong and consistent wind resources, maximizing energy production potential and minimizing visual and environmental impacts. The electricity generated by offshore wind turbines is transmitted to onshore grid infrastructure via underwater cables, where it is distributed to energy communities for consumption. Wind offshore fleets contribute to renewable energy diversification, decarbonization, and energy security, supporting sustainable development and climate change mitigation goals.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "C. H. Lin et al., \"Offshore Wind Farm Fleet Operation Considering Energy Storage Systems and Demand Response,\" *Energy Conversion and Management*, vol. 231, p. 113794, 2021.",
+                        "type": "text"
+                    }
+                },
+                "HYDRO_FLEET": {
+                    "TERM": {
+                        "value": "Hydro Fleet",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A network of hydroelectric power plants or turbines utilizing flowing water from rivers, streams, or reservoirs to generate electricity, contributing to the renewable energy mix of energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A hydro fleet comprises interconnected hydroelectric power plants or turbines integrated into water bodies, such as rivers, streams, or reservoirs, to harness the kinetic energy of flowing water and convert it into electricity. These facilities utilize hydraulic turbines and generators to capture the energy potential of water movement, typically through dam structures or run-of-river installations. The electricity generated by hydro fleets is transmitted to the grid for distribution to energy communities, providing clean and reliable renewable energy supply. Hydro fleets offer flexible and dispatchable energy generation, complementing variable renewable sources like solar and wind, and supporting grid stability and resilience.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "S. Wang et al., \"Hydropower Fleet Planning and Operation: A Comprehensive Review,\" *Renewable and Sustainable Energy Reviews*, vol. 124, p. 109796, 2020.",
+                        "type": "text"
+                    }
+                },
+                "GEOTHERMAL_FLEET": {
+                    "TERM": {
+                        "value": "Geothermal Fleet",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A collection of geothermal energy systems utilizing heat from the Earth's subsurface to produce electricity or provide direct heating and cooling services within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A geothermal fleet consists of interconnected geothermal energy systems deployed within an energy community to harness heat energy from the Earth's subsurface for electricity generation, heating, or cooling purposes. These systems utilize geothermal heat pumps, geothermal power plants, or direct-use applications to exploit the Earth's natural heat reservoirs, such as geothermal reservoirs or hot aquifers. Geothermal energy extraction involves drilling wells to access hot water or steam reservoirs, which are then utilized to drive turbines for electricity generation or provide direct heat exchange for space heating, district heating, or industrial processes. Geothermal fleets offer renewable and reliable energy supply, with minimal environmental impact and greenhouse gas emissions, supporting sustainable energy development and climate change mitigation.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "Y. Ji et al., \"A Review of Geothermal Fleet Applications in Energy Communities,\" *Energy*, vol. 240, p. 122012, 2022.",
+                        "type": "text"
+                    }
+                },
+                "SOLAR_THERMAL": {
+                    "TERM": {
+                        "value": "Solar Thermal",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A renewable energy technology that utilizes solar collectors to absorb sunlight and transform it into heat energy for water heating, space heating, or industrial processes, complementing solar PV systems in energy communities. These are known as hybrid PVT.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Solar thermal technology employs solar collectors to capture and convert solar radiation into thermal energy, primarily for water heating, space heating, or industrial applications. These collectors, typically mounted on rooftops or ground-mounted arrays, absorb sunlight and transfer the captured heat to a fluid medium, such as water or air, circulating within the collector system. The heated fluid is then stored in thermal storage tanks or utilized directly for various heating purposes, including domestic hot water supply, space heating in buildings, or industrial process heat. Solar thermal systems can also be integrated with solar photovoltaic (PV) technology in hybrid configurations, known as photovoltaic-thermal (PVT) systems, to maximize energy output and system efficiency. Solar thermal installations contribute to renewable energy deployment, energy savings, and carbon emissions reduction, supporting sustainable development and climate change mitigation objectives.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "R. J. Taylor et al., \"Solar Thermal Energy for Sustainable Communities: A Review of Applications and Technologies,\" *Solar Energy*, vol. 223, pp. 369-387, 2021.",
+                        "type": "text"
+                    }
+                },
+                "BIOMASS_BOILER": {
+                    "TERM": {
+                        "value": "Biomass Boiler",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A combustion-based heating system that utilizes organic materials such as wood, agricultural residues, or waste biomass to produce heat for space heating, water heating, or steam generation within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A biomass boiler is a type of heating system that combusts organic biomass materials, such as wood chips, agricultural residues, or municipal solid waste, to generate heat for space heating, water heating, or industrial processes. Biomass combustion releases thermal energy, which is transferred to a heat transfer medium, typically water or steam, circulating within the boiler system. The generated heat can be used directly for building heating systems or converted into electricity through steam turbines for power generation. Biomass boilers offer a renewable and sustainable alternative to fossil fuel-based heating systems, contributing to carbon emissions reduction and resource conservation in energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "B. S. Thoradeniya et al., \"A Review of Biomass Boiler Technologies for Energy Communities,\" *Renewable and Sustainable Energy Reviews*, vol. 144, p. 110968, 2021.",
+                        "type": "text"
+                    }
+                },
+                "GAS_BOILER": {
+                    "TERM": {
+                        "value": "Gas Boiler",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A heating appliance fueled by natural gas or liquefied petroleum gas (LPG), commonly used for space heating and hot water supply in residential, commercial, and industrial buildings within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A gas boiler is a heating device that burns natural gas or liquefied petroleum gas (LPG) to produce heat for space heating, domestic hot water supply, or process heating applications. Gas boilers utilize combustion chambers and heat exchangers to transfer thermal energy from burning gas to a heat transfer medium, typically water or steam, which is then distributed throughout the building via heating systems or plumbing networks. These boilers may operate in combination with central heating systems, radiant floor heating, or hydronic heating systems to provide efficient and reliable space heating solutions. Gas boilers offer high energy efficiency, convenience, and versatility, making them a popular choice for heating in residential, commercial, and industrial settings within energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "R. M. Silva et al., \"Gas Boiler Technology Review for Energy Communities,\" *Energy Conversion and Management*, vol. 239, p. 114035, 2022.",
+                        "type": "text"
+                    }
+                },
+                "HEAT_PUMP": {
+                    "TERM": {
+                        "value": "Heat Pump",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "An energy-efficient electric device that transfers heat from one place to another using a refrigeration cycle. It can both heat and cool spaces by extracting heat from ambient air, water, or ground sources.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A heat pump is a thermodynamic device that utilizes a refrigeration cycle to transfer heat energy from a low-temperature heat source to a high-temperature heat sink, effectively heating or cooling a space depending on the operational mode. Heat pumps extract heat from ambient air, water bodies, or underground soil through an evaporator coil, which absorbs thermal energy from the source medium. The absorbed heat is then compressed and transferred to a condenser coil, where it is released into the heating or cooling system for space conditioning. Heat pumps offer energy-efficient heating and cooling solutions, leveraging renewable energy sources such as air, water, or ground heat to provide comfort and climate control in residential, commercial, and industrial buildings within energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "S. Gupta et al., \"Heat Pump Applications in Energy Communities: A Review,\" *Renewable Energy*, vol. 175, pp. 294-307, 2022.",
+                        "type": "text"
+                    }
+                },
+                "GEOTHERMAL_HEAT": {
+                    "TERM": {
+                        "value": "Geothermal Heat",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Heat energy extracted from the Earth's subsurface through geothermal systems or wells, utilized for direct heating, district heating, or electricity generation applications within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Geothermal heat refers to thermal energy stored within the Earth's crust, which can be extracted and utilized for various heating, cooling, or power generation purposes. Geothermal heat extraction typically involves drilling wells into hot rock formations or accessing natural geothermal reservoirs, where high-temperature water or steam is present. The extracted geothermal fluid is then circulated through heat exchange systems to transfer thermal energy to buildings for space heating, district heating networks for community-wide heating, or geothermal power plants for electricity generation. Geothermal heat offers a renewable and sustainable energy resource, with minimal environmental impact and greenhouse gas emissions, supporting energy independence and resilience in diverse energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "L. Zhang et al., \"Geothermal Heat Utilization in Energy Communities: A Comprehensive Review,\" *Applied Energy*, vol. 290, p. 116711, 2021.",
+                        "type": "text"
+                    }
+                },
+                "METHANISATION": {
+                    "TERM": {
+                        "value": "Methanisation",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The biological process of converting organic matter, such as agricultural residues, food waste, or sewage, into methane-rich biogas through anaerobic digestion, for use as a renewable energy source within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Methanization, also known as anaerobic digestion, is a biological process that breaks down organic matter, such as crop residues, animal manure, food waste, or sewage, in the absence of oxygen to produce biogas, a methane-rich renewable energy source. Anaerobic microorganisms decompose organic substrates, releasing methane (CH4) and carbon dioxide (CO2) gases as metabolic byproducts. The produced biogas can be collected, purified, and utilized as a renewable fuel for electricity generation, heating, or vehicle fuel applications within energy communities. Methanization offers multiple environmental benefits, including waste management, methane emissions reduction, and renewable energy production, supporting circular economy principles and sustainable development goals.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "A. R. Jamaludin et al., \"Methanization for Renewable Energy Production: A Review,\" *Renewable Energy*, vol. 187, pp. 1497-1513, 2022.",
+                        "type": "text"
+                    }
+                },
+                "GAS_CHP": {
+                    "TERM": {
+                        "value": "Gas CHP (Combined Heat and Power)",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A Combined Heat and Power system that simultaneously generates electricity and useful heat from a single fuel source, typically natural gas, providing energy-efficient decentralized power and heat supply to buildings and facilities within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Gas CHP, or gas-fired combined heat and power, is a decentralized energy generation system that utilizes natural gas as a primary fuel source to produce both electricity and heat in a single integrated process. Gas CHP systems employ internal combustion engines, gas turbines, or microturbines to convert chemical energy from natural gas combustion into mechanical energy, which drives electrical generators to produce electricity. The waste heat generated during electricity generation is captured and utilized for space heating, water heating, or process heating applications, improving overall energy efficiency and reducing primary energy consumption. Gas CHP offers reliable and resilient energy supply, with potential grid independence and cost savings benefits for buildings, campuses, or industrial facilities within energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "H. Li et al., \"Gas CHP Systems for Energy Communities: A Review,\" *Applied Energy*, vol. 299, p. 117216, 2022.",
+                        "type": "text"
+                    }
+                },
+                "BATTERY_STORAGE": {
+                    "TERM": {
+                        "value": "Battery/Storage",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Energy storage systems, typically based on lithium-ion batteries or other technologies, used to store excess electricity generated from renewable sources for later use or to provide grid services such as peak shaving, load shifting, and frequency regulation within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Battery/storage systems are electrochemical energy storage devices that store electrical energy in chemical form during periods of surplus generation and release it when needed to meet demand or provide grid services. Lithium-ion batteries, lead-acid batteries, flow batteries, and other storage technologies are commonly used for this purpose. Battery/storage systems play a crucial role in integrating variable renewable energy sources like solar and wind into the grid by smoothing out fluctuations in generation and ensuring a reliable power supply. They also provide grid support services such as frequency regulation, voltage stabilization, and peak shaving, enhancing grid stability and resilience. Battery/storage systems contribute to energy independence, grid flexibility, and carbon emissions reduction in energy communities, supporting the transition to a sustainable and low-carbon energy future.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "Z. Wang et al., \"Battery Energy Storage Systems in Energy Communities: A Review,\" *Applied Energy*, vol. 306, p. 117716, 2022.",
+                        "type": "text"
+                    }
+                },
+                "HEAT_STORAGE": {
+                    "TERM": {
+                        "value": "Heat Storage",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Thermal energy storage systems, like hot water tanks, can store excess heat generated from renewable or conventional sources for later use in heating applications, improving energy efficiency and flexibility within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Heat storage systems are thermal energy storage devices that store excess heat generated from renewable or conventional sources during periods of low demand for later use in heating applications. These systems utilize insulated tanks or reservoirs filled with a heat transfer medium, such as water or phase-change materials, to store thermal energy efficiently. Heat storage can be integrated with solar thermal collectors, biomass boilers, or district heating networks to capture and store surplus heat for space heating, domestic hot water supply, or industrial process heating. By decoupling heat generation from heat demand, heat storage systems enhance energy flexibility, system reliability, and overall energy efficiency in energy communities, supporting renewable energy integration and demand-side management strategies.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "P. Liu et al., \"Heat Storage Systems for Energy Communities: Technologies and Applications,\" *Energy and Buildings*, vol. 260, p. 111936, 2022.",
+                        "type": "text"
+                    }
+                },
+                "GAS_STORAGE": {
+                    "TERM": {
+                        "value": "Gas Storage",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Facilities or infrastructure for storing natural gas or synthetic gases, such as hydrogen or biogas, to ensure reliable and flexible energy supply for heating, power generation, or transportation needs within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Gas storage facilities are essential components of energy infrastructure designed to store natural gas or synthetic gases for later use in various energy applications. These facilities typically consist of underground caverns, depleted gas reservoirs, or above-ground tanks capable of storing large volumes of compressed or liquefied gases. Gas storage helps balance supply and demand fluctuations, ensuring continuous and reliable energy supply during peak demand periods, supply disruptions, or emergencies. These facilities support multiple energy sectors, including heating, power generation, industrial processes, and transportation, by providing flexibility, resilience, and security of energy supply within energy communities. Gas storage technologies play a critical role in energy transition strategies, facilitating the integration of renewable gases and decarbonization efforts in the transition to a sustainable energy future.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "R. G. Gupta et al., \"Gas Storage Technologies for Sustainable Energy Communities: A Review,\" *Energy*, vol. 436, p. 116244, 2022.",
+                        "type": "text"
+                    }
+                },
+                "CREATION_DHN": {
+                    "TERM": {
+                        "value": "Creation of DHN",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The establishment of a centralized system for distributing heat energy from a centralized or decentralized heat source to multiple buildings or users within a defined area, promoting energy efficiency and decarbonization in heating systems within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "The creation of district heating networks (DHN) involves the design, construction, and operation of a centralized infrastructure to distribute heat energy from heat generation sources, such as biomass boilers, CHP plants, or geothermal systems, to multiple end-users within a localized area. DHN typically consists of insulated pipes, heat exchangers, and distribution networks that deliver hot water or steam to buildings for space heating, domestic hot water supply, or industrial processes. Centralized heat generation and distribution in DHN offer several advantages, including energy efficiency, fuel flexibility, and emissions reduction compared to individual heating systems. DHN integration promotes decarbonization and renewable energy utilization in heating systems, contributing to energy transition goals and sustainability objectives within energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "S. Patel et al., \"District Heating Network Creation and Optimization for Urban Energy Communities: A Review,\" *Energy Conversion and Management*, vol. 245, p. 114432, 2022.",
+                        "type": "text"
+                    }
+                },
+                "CONEECTION_TO_DHN": {
+                    "TERM": {
+                        "value": "Connection to the DHN",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "The process of linking buildings, facilities, or energy systems to a district heating network to access centralized heat supply and benefit from the advantages of efficient and sustainable heat distribution within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "Connection to the district heating network (DHN) involves the installation and integration of building heating systems or energy infrastructure with the existing DHN infrastructure to receive centralized heat supply services. This process typically includes connecting buildings to DHN distribution pipes, installing heat exchangers or heat interface units, and configuring heating systems for compatibility with DHN operation. Connection to DHN offers numerous benefits, including access to efficient and reliable heat supply, reduced energy consumption, and lower environmental impact compared to individual heating systems. DHN connection supports energy transition objectives, promotes renewable heat integration, and enhances energy efficiency in buildings and facilities within energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "T. W. Lee et al., \"Connection Strategies for Buildings to District Heating Networks: A Review,\" *Applied Energy*, vol. 315, p. 115940, 2022.",
+                        "type": "text"
+                    }
+                },
+                "DHN_SUPPLIER": {
+                    "TERM": {
+                        "value": "DHN Supplier",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "A provider or operator responsible for managing and supplying heat energy to buildings or customers connected to a district heating network, ensuring reliable, affordable, and environmentally friendly heat supply within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A district heating network (DHN) supplier is an entity responsible for the operation, maintenance, and management of the DHN infrastructure and the provision of heat energy services to connected buildings or end-users within an energy community. DHN suppliers oversee heat generation, distribution, metering, billing, and customer service activities to ensure reliable, efficient, and environmentally friendly heat supply. These entities may include municipal utilities, energy companies, cooperatives, or public-private partnerships with expertise in district heating system operation and management. DHN suppliers play a crucial role in optimizing DHN performance, promoting energy efficiency, and implementing renewable heat integration strategies to meet sustainability goals and customer needs in energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "J. K. Sharma et al., \"District Heating Network Suppliers: Roles, Responsibilities, and Challenges in Energy Communities,\" *Energy Policy*, vol. 161, p. 113874, 2022.",
+                        "type": "text"
+                    }
+                },
+                "CHARGING_STATION": {
+                    "TERM": {
+                        "value": "Charging Station",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "Infrastructure for recharging electric vehicles (EVs) or plug-in hybrid vehicles (PHEVs), offering convenient access to EV charging services and supporting the adoption of electric mobility within energy communities.",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "A charging station, also known as an electric vehicle supply equipment (EVSE), is a specialized infrastructure equipped with electric outlets, connectors, and control systems designed to recharge the batteries of electric vehicles (EVs) or plug-in hybrid vehicles (PHEVs). Charging stations provide electrical power to EVs/PHEVs for recharging purposes, enabling drivers to extend their vehicle range and maintain battery performance. These stations may vary in power capacity, charging speed, and connectivity options, including Level 1 (120 volts), Level 2 (240 volts), and DC fast charging (480 volts) stations. Charging stations can be installed in various locations, including residential properties, commercial facilities, public parking areas, and along highways, to support the widespread adoption of electric mobility and reduce dependence on fossil fuels in transportation within energy communities.",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "L. H. Smith et al., \"Electric Vehicle Charging Infrastructure: Technologies, Deployment Strategies, and Impact on Energy Communities,\" *Transportation Research Part D: Transport and Environment*, vol. 113, p. 103279, 2022.",
+                        "type": "text"
+                    }
+                },
+                "GRID": {
+                    "TERM": {
+                        "value": "Grid",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "P1",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "P2",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "REFERENCE",
+                        "type": "text"
+                    }
+                },
+                "DC": {
+                    "TERM": {
+                        "value": "DC",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "P1",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "P2",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "REFERENCE",
+                        "type": "text"
+                    }
+                },
+                "ELECTRIC_HEATER": {
+                    "TERM": {
+                        "value": "Electric Heater",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "P1",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "P2",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "REFERENCE",
+                        "type": "text"
+                    }
+                },
+                "OTHER": {
+                    "TERM": {
+                        "value": "Other",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "P1",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "P2",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "REFERENCE",
+                        "type": "text"
+                    }
+                },
+                "OIL_BOILER": {
+                    "TERM": {
+                        "value": "Oil Boiler",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "P1",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "P2",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "REFERENCE",
+                        "type": "text"
+                    }
+                },
+                "HYDROGEN": {
+                    "TERM": {
+                        "value": "Hydrogen",
+                        "type": "text"
+                    },
+                    "P1": {
+                        "value": "P1",
+                        "type": "text"
+                    },
+                    "P2": {
+                        "value": "P2",
+                        "type": "text"
+                    },
+                    "REFERENCE": {
+                        "value": "REFERENCE",
+                        "type": "text"
+                    }
+                }
+            }
+        }
+    },
+    "LOG_IN": {
+        "HEADING": {
+            "value": "Welcome back!",
+            "type": "text"
+        },
+        "LOG_IN": {
+            "value": "Log In",
+            "type": "text"
+        },
+        "PASSWORD_HINT": {
+            "value": "Your password must be at least 8 characters long.",
+            "type": "text"
+        },
+        "USER": {
+            "value": "User",
+            "type": "text"
+        },
+        "": {
+            "value": "Password",
+            "type": "text"
+        },
+        "NO_ACCOUNT": {
+            "value": "Don't have an account?",
+            "type": "text"
+        },
+        "CREATE_ACCOUNT": {
+            "value": "Create an account",
+            "type": "text"
+        },
+        "RESET_PASSWORD": {
+            "value": "Reset your password",
+            "type": "text"
+        }
+    },
+    "COMMUNITY": {
+        "COMMUNITY_SAVE": {
+            "RESULTS": {
+                "value": "Community results",
+                "type": "text"
+            },
+            "NEW_ALTERNATIVE": {
+                "value": "New alternative",
+                "type": "text"
+            },
+            "ADD_MEMBERS": {
+                "value": "Add members",
+                "type": "text"
+            },
+            "HINT": {
+                "value": "This is your community. Save it to keep exploring!",
+                "type": "text"
+            },
+            "SAVE_THE_COMMUNITY": {
+                "value": "Save the community",
+                "type": "text"
+            }
+        },
+        "PROGRESS": {
+            "HEADING": {
+                "value": "Progress",
+                "type": "text"
+            },
+            "CREATE_COMMUNITY": {
+                "value": "Create your community",
+                "type": "text"
+            },
+            "REFINE": {
+                "value": "Refine your community",
+                "type": "text"
+            },
+            "CREATE_ALTERNATIVE": {
+                "value": "Create our first alternative",
+                "type": "text"
+            },
+            "COMPARE_SCENARIOS": {
+                "value": "Compare scenarios",
+                "type": "text"
+            },
+            "ADD_MEMBER": {
+                "value": "Add member",
+                "type": "text"
+            },
+            "CREATED_BY_ME": {
+                "value": "Created by you",
+                "type": "text"
+            }
+        },
+        "FIND_COMMUNITY": {
+            "HEADING_1": {
+                "value": "Find your community",
+                "type": "text"
+            },
+            "HEADING_2": {
+                "value": "Communities in the area",
+                "type": "text"
+            },
+            "CAPTION_1": {
+                "value": "Search the location and select your community on the map",
+                "type": "text"
+            },
+            "CAPTION_2": {
+                "value": "Select an existing community or create a new one",
+                "type": "text"
+            },
+            "CANT_FIND": {
+                "value": "Can't find your community?",
+                "type": "text"
+            },
+            "CREATE_IT": {
+                "value": "Create it",
+                "type": "text"
+            },
+            "HINT": {
+                "value": "Only public data about this community is being shown. Access as a member for further features.",
+                "type": "text"
+            }
+        },
+        "ALTERNATIVES": {
+            "HEADING":{
+                "value": "Alternatives",
+                "type": "text"
+            },
+            "NO_ALTERNATIVES_YET":{
+                "value": "There are no alternatives within the community yet.",
+                "type": "text"
+            }
+        },
+        "ACCESS_AS_A_MEMBER": {
+            "value": "Access as a member",
+            "type": "text"
+        },
+        "COMMUNITY": {
+            "value": "Community",
+            "type": "text"
+        },
+        "OUR_COMMUNITY": {
+            "value": "Your community",
+            "type": "text"
+        },
+        "CURRENT_NAME": {
+            "value": "Current name:",
+            "type": "text"
+        },
+        "ALL_ALTERNATIVES": {
+            "value": "All alternatives",
+            "type": "text"
+        },
+        "RESULTS": {
+            "value": "Results",
+            "type": "text"
+        },
+        "COMMUNITYS_ACHIEVEMENTS": {
+            "value": "Community\u2019s achievements",
+            "type": "text"
+        },
+        "MY_ACHIEVEMENTS": {
+            "value": "Your achievements",
+            "type": "text"
+        },
+        "OVERLAY1": {
+            "CHANGE_NAME": {
+                "value": "Change the name of your community",
+                "type": "text"
+            },
+            "ADD_DETAILS": {
+                "value": "Add details to your community to get a more precise planning",
+                "type": "text"
+            },
+            "REFINE": {
+                "value": "Refine community",
+                "type": "text"
+            }
+        },
+        "OVERLAY2": {
+            "HEADING": {
+                "value": "In which level of detail do you want to refine your community?",
+                "type": "text"
+            },
+            "DESCRIPTION": {
+                "value": "Add details to your community to get a more precise planning",
+                "type": "text"
+            },
+            "REGULAR": {
+                "value": "Regular",
+                "type": "text"
+            },
+            "ADVANCED": {
+                "value": "Advanced",
+                "type": "text"
+            }
+        },
+        "COMMUNITY_SETTINGS":{
+            "HEADING":{
+                "value": "Community settings",
+                "type": "text"
+            },
+            "REFINE":{
+                "HEADING":{
+                    "value": "Refine",
+                    "type": "text"
+                }
+            },
+            "RENAME":{
+                "HEADING":{
+                    "value": "Rename",
+                    "type": "text"
+                },
+                "TEXT_INPUT":{
+                    "value": "Name of the community",
+                    "type": "text"
+                }
+            },
+            "DELETE":{
+                "HEADING":{
+                    "value": "Delete",
+                    "type": "text"
+                },
+                "ALERT_TITLE":{
+                    "value": "Are you sure you want to delete this community?",
+                    "type": "text"
+                },
+                "ALERT_BODY":{
+                    "value": "You are about to permanently delete this community and all associated data. This action cannot be undone. Are you sure you want to continue?",
+                    "type": "text"
+                }
+            }
+        },
+        "COMMUNITY_PUBLIC": {
+            "JOIN": {
+                "HEADING": {
+                    "value": "Access as a member",
+                    "type": "text"
+                },
+                "INSERT_CODE": {
+                    "value": "Insert accessing code",
+                    "type": "text"
+                },
+                "HINT": {
+                    "value": "This accessing code can be shared by any member",
+                    "type": "text"
+                },
+                "REQUEST_PERMISSION": {
+                    "value": "Request permission",
+                    "type": "text"
+                }
+            },
+            "HINT": {
+                "value": "Only public data is being shown. Access as a member for full content",
+                "type": "text"
+            }
+        },
+        "KPI_CARD": {
+            "KPI_NAME":{
+                "value": "Primary energy consumption",
+                "type": "text"
+            },
+            "VALUE_AND_UNIT":{
+                "value": "1,1 MWh",
+                "type": "text"
+            },
+            "CITIZEN_KPI":{
+                "value": "= 500 hours watching TV",
+                "type": "text"
+            },
+            "DESCRIPTION":{
+                "value": "Primary energy refers to the amount of energy from natural resources (e.g. natural gas, solar, wind, etc.) that is needed to cover your needs. In your country the average primary energy consumption per household is {xxx} whereas yours is {yyy}, i.e. your consumption is {XXX higher/lower/}/ {equal} to the average one",
+                "type": "text"
+            },
+            "ENERGY_USE": {
+                "KPI_NAME": {
+                    "value": "Energy use",
+                    "type": "text"
+                },
+                "UNIT": {
+                    "value": "MWh",
+                    "type": "text"
+                },
+                "DESCRIPTION": {
+                    "value": "of local energy used with current systems",
+                    "type": "text"
+                },
+                "CITIZEN_KPI": {
+                    "A": {
+                        "value": "hours watching TV",
+                        "type": "text"
+                    }
+                }
+            },
+            "LOSS_OF_LOAD": {
+                "KPI_NAME": {
+                    "value": "Loss of load",
+                    "type": "text"
+                },
+                "UNIT": {
+                    "value": "hours",
+                    "type": "text"
+                },
+                "DESCRIPTION": {
+                    "value": "per year in which there is a situation of loss of load",
+                    "type": "text"
+                },
+                "CITIZEN_KPI": {
+                    "A": {
+                        "value": "home-cooked pizzas",
+                        "type": "text"
+                    }
+                }
+            },
+            "CO2_EMISSIONS_REDUCTION": {
+                "KPI_NAME": {
+                    "value": "CO2 emissions reduction",
+                    "type": "text"
+                },
+                "UNIT": {
+                    "value": "kg CO2eq",
+                    "type": "text"
+                },
+                "DESCRIPTION": {
+                    "value": "per year of emissions reduced associated with energy production",
+                    "type": "text"
+                },
+                "CITIZEN_KPI": {
+                    "A": {
+                        "value": "total emissions absorved by 18 trees per year",
+                        "type": "text"
+                    }
+                }
+            },
+            "PRODUCTION_COSTS": {
+                "KPI_NAME": {
+                    "value": "Production costs",
+                    "type": "text"
+                },
+                "UNIT": {
+                    "value": "k\u20ac",
+                    "type": "text"
+                },
+                "DESCRIPTION": {
+                    "value": "of costs incurred by the operation of each production asset",
+                    "type": "text"
+                },
+                "CITIZEN_KPI": {
+                    "A": {
+                        "value": "\u20ac per member",
+                        "type": "text"
+                    }
+                }
+            },
+            "INVESTMENT_COSTS": {
+                "KPI_NAME": {
+                    "value": "Investment costs",
+                    "type": "text"
+                },
+                "UNIT": {
+                    "value": "k\u20ac",
+                    "type": "text"
+                },
+                "DESCRIPTION": {
+                    "value": "of investment cost per asset",
+                    "type": "text"
+                },
+                "CITIZEN_KPI": {
+                    "A": {
+                        "value": "\u20ac per member",
+                        "type": "text"
+                    }
+                }
+            }
+        }
+    },
+    "ACCESS_ALTERNATIVES": {
+        "FIND_COMMUNITY_1": {
+            "HEADING": {
+                "value": "Find your community",
+                "type": "text"
+            },
+            "DESCRIPTION": {
+                "value": "Search the location and select your community on the map",
+                "type": "text"
+            },
+            "CANT_FIND": {
+                "value": "Can't you find your community?",
+                "type": "text"
+            },
+            "CREATE": {
+                "value": "Create it",
+                "type": "text"
+            }
+        },
+        "FIND_COMMUNITY_2": {
+            "HEADING": {
+                "value": "Communities in the area",
+                "type": "text"
+            },
+            "DESCRIPTION": {
+                "value": "Select an existing community or create a new one",
+                "type": "text"
+            }
+        }
+    },
+    "SCENARIO": {
+        "RESULTS_FOR_THIS_GOAL": {
+            "value": "Results for this goal",
+            "type": "text"
+        },
+        "ACTIONS": {
+            "value": "Actions to achieve this goal",
+            "type": "text"
+        },
+        "EDIT": {
+            "value": "Edit alternative",
+            "type": "text"
+        },
+        "NEW": {
+            "value": "New alternative",
+            "type": "text"
+        },
+        "COMPARE": {
+            "value": "Compare",
+            "type": "text"
+        }
+    }
+}

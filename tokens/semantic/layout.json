@@ -1,0 +1,42 @@
+{
+  "spacing": {
+    "BBFE": {
+      "value": "{space.25.value}",
+      "type": "spacing"
+    },
+    "BEST_FRIENDS": {
+      "value": "{space.50.value}",
+      "type": "spacing"
+    },
+    "CLOSE_FRIENDS_SMALL": {
+      "value": "{space.75.value}",
+      "type": "spacing"
+    },
+    "CLOSE_FRIENDS_REGULAR": {
+      "value": "{space.100.value}",
+      "type": "spacing"
+    },
+    "CLOSE_ISH_FRIENDS": {
+      "value": "{space.150.value}",
+      "type": "spacing"
+    },
+    "FRIENDS": {
+      "value": "{space.200.value}",
+      "type": "spacing"
+    },
+    "ACQUAINTANCES": {
+      "value": "{space.400.value}",
+      "type": "spacing"
+    },
+    "DISTANT_ACQUAINTANCES": {
+      "value": "{space.450.value}",
+      "type": "spacing"
+    },
+    "STRANGERS": {
+      "value": "{space.800.value}",
+      "type": "spacing"
+    }
+  }
+}
+
+

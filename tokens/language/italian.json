@@ -1,0 +1,756 @@
+{
+  "NAVIGATION": {
+    "ADD_DETAILS": {
+      "value": "AGGIUNGI DETTAGLI PER MIGLIORARE L'ACCURATEZZA",
+      "type": "text"
+    },
+    "BACK": {
+      "value": "Torna indietro",
+      "type": "text"
+    },
+    "CANCEL": {
+      "value": "Annulla",
+      "type": "text"
+    },
+    "CLOSE": {
+      "value": "Chiudi",
+      "type": "text"
+    },
+    "CONTINUE": {
+      "value": "Continua",
+      "type": "text"
+    },
+    "COPYRIGHT": {
+      "value": "Copyright © Fondazione CARTIF. Tutti i diritti riservati",
+      "type": "text"
+    },
+    "NEXT": {
+      "value": "Successivo",
+      "type": "text"
+    },
+    "OK": {
+      "value": "OK",
+      "type": "text"
+    },
+    "QUIT": {
+      "value": "Esci",
+      "type": "text"
+    },
+    "SAVE": {
+      "value": "Salva",
+      "type": "text"
+    },
+    "SEE_MORE": {
+      "value": "Vedi di più",
+      "type": "text"
+    },
+    "SEE_LESS": {
+      "value": "Vedi di meno",
+      "type": "text"
+    },
+    "TRY_AGAIN": {
+      "value": "Riprova",
+      "type": "text"
+    }
+  },
+  "MENU": {
+    "HOME": {
+      "value": "Home",
+      "type": "text"
+    },
+    "FAQ": {
+      "value": "FAQ",
+      "type": "text"
+    },
+    "ABOUT": {
+      "value": "Sul progetto",
+      "type": "text"
+    },
+    "SETTINGS": {
+      "value": "Impostazioni",
+      "type": "text"
+    },
+    "LOG_OUT": {
+      "value": "Esci",
+      "type": "text"
+    },
+    "ADVANCED": {
+      "HEADING": {
+        "value": "Avanzate",
+        "type": "text"
+      },
+      "DESCRIPTION": {
+        "value": "Passa alla Modalità Avanzata per approfondimenti tecnici avanzati e funzionalità aggiuntive.",
+        "type": "text"
+      }
+    }
+  },
+  "LANGUAGE_MENU": {
+    "LANGUAGE": {
+      "value": "Lingua",
+      "type": "text"
+    },
+    "ENGLISH": {
+      "value": "Inglese",
+      "type": "text"
+    },
+    "SPANISH": {
+      "value": "Spagnolo",
+      "type": "text"
+    },
+    "GERMAN": {
+      "value": "Tedesco",
+      "type": "text"
+    },
+    "ITALIAN": {
+      "value": "Italiano",
+      "type": "text"
+    },
+    "SWEDISH": {
+      "value": "Svedese",
+      "type": "text"
+    },
+    "BASQUE": {
+      "value": "Basco",
+      "type": "text"
+    }
+  },
+  "LANDING": {
+    "DISPLAY": {
+      "value": "Scopri il potere della collaborazione",
+      "type": "text"
+    },
+    "SUB_DISPLAY": {
+      "value": "Quali sono i benefici? Quali sono le migliori opzioni per te? Crea la tua comunità energetica e scoprilo!",
+      "type": "text"
+    },
+    "MAIN_CTA": {
+      "value": "Inizia ora",
+      "type": "text"
+    },
+    "SECONDARY_CTA": {
+      "value": "Vedi moduli",
+      "type": "text"
+    },
+    "MODULES": {
+      "HEADING": {
+        "value": "Ottieni ciò di cui hai realmente bisogno",
+        "type": "text"
+      },
+      "SUBHEADING": {
+        "value": "Strumenti flessibili per tutti",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Scegli tra i diversi moduli in base ai tuoi interessi",
+        "type": "text"
+      },
+      "BASIC": {
+        "HEADING": {
+          "value": "Modellazione guidata",
+          "type": "text"
+        }
+      },
+      "ADVANCED": {
+        "HEADING": {
+          "value": "Modellazione avanzata",
+          "type": "text"
+        }
+      },
+      "NETWORKS": {
+        "HEADING": {
+          "value": "Dimensionamento della rete",
+          "type": "text"
+        }
+      }
+    },
+    "SUCCESSFUL_STORIES": {
+      "HEADING": {
+        "value": "Impara dagli altri",
+        "type": "text"
+      },
+      "SUBHEADING": {
+        "value": "Esempi ispiratori",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Lasciati ispirare dalle esperienze di altre comunità in Europa",
+        "type": "text"
+      }
+    },
+    "KNOWLEDGE_CENTRE": {
+      "HEADING": {
+        "value": "Approfondisci",
+        "type": "text"
+      },
+      "SUBHEADING": {
+        "value": "Centro di conoscenza",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Esplora risorse pertinenti e approfondisci le comunità energetiche",
+        "type": "text"
+      },
+      "CTA": {
+        "value": "Accedi alle risorse",
+        "type": "text"
+      }
+    },
+    "PRIVACY_POLICY": {
+      "value": "POLITICA SULLA PRIVACY",
+      "type": "text"
+    },
+    "TERMS_AND_CONDITIONS": {
+      "value": "TERMINI E CONDIZIONI",
+      "type": "text"
+    },
+    "NAME": {
+      "HEADING": {
+        "value": "Qual è il nome della tua comunità?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Scrivi il nome della tua comunità energetica.",
+        "type": "text"
+      }
+    }
+  },
+  "BASELINE": {
+    "LOCATION": {
+      "HEADING": {
+        "value": "Dove si trova la tua comunità?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Seleziona sulla mappa o cerca un indirizzo",
+        "type": "text"
+      },
+      "ALERT": {
+        "value": "Per creare la tua comunità, dobbiamo conoscere la sua ubicazione. Per favore, forniscine una per continuare",
+        "type": "text"
+      }
+    },
+    "SIZE": {
+      "BASIC": {
+        "HEADING": {
+          "value": "Quanti edifici ci sono nella tua comunità?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Seleziona il numero di membri",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "edifici",
+          "type": "text"
+        }
+      }
+    },
+    "ALERT": {
+      "QUIT": {
+        "HEADING": {
+          "value": "Sei sicuro di voler uscire?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Se non completi questo set di passaggi, perderai i progressi.",
+          "type": "text"
+        }
+      },
+      "NO_PAGE": {
+        "HEADING": {
+          "value": "Qui non c'è ancora niente da vedere...",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Stiamo attualmente sviluppando questa pagina. Torna presto!",
+          "type": "text"
+        }
+      },
+      "ERROR": {
+        "HEADING": {
+          "value": "Ops!",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Pagina Non Trovata (Errore 404)",
+          "type": "text"
+        }
+      },
+      "LOG_IN": {
+        "HEADING": {
+          "value": "Accesso richiesto",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Per accedere a questa sezione devi essere collegato.",
+          "type": "text"
+        },
+        "SUCCESS": {
+          "value": "Accesso effettuato con successo",
+          "type": "text"
+        },
+        "ERROR": {
+          "value": "Accesso non corretto",
+          "type": "text"
+        },
+        "ERROR_BODY": {
+          "value": "Il tuo account o password sono errati.",
+          "type": "text"
+        }
+      },
+      "KEEP_ADDING_DETAILS": {
+        "HEADING": {
+          "value": "Continua ad aggiungere dettagli",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Non hai esaminato tutti gli edifici della tua comunità",
+          "type": "text"
+        }
+      }
+    },
+    "USE": {
+      "HEADING": {
+        "value": "Qual è il tipo principale di edificio nella tua comunità?",
+        "type": "text"
+      },
+      "SINGLE_FAMILY_HOUSES": {
+        "value": "Case unifamiliari",
+        "type": "text"
+      },
+      "MULTI_FAMILY_HOUSES": {
+        "value": "Case multifamiliari",
+        "type": "text"
+      },
+      "OFFICES": {
+        "value": "Uffici",
+        "type": "text"
+      },
+      "APARTMENT_BLOCKS": {
+        "value": "Blocchi di appartamenti",
+        "type": "text"
+      },
+      "COMMERCIAL": {
+        "value": "Commerciale",
+        "type": "text"
+      },
+      "PUBLIC": {
+        "value": "Pubblico",
+        "type": "text"
+      }
+    },
+    "USER_PROFILE": {
+      "HEADING": {
+        "value": "Qual è il profilo più comune nella tua comunità?",
+        "type": "text"
+      },
+      "STUDENTS": {
+        "value": "Studenti",
+        "type": "text"
+      },
+      "ADULTS": {
+        "value": "Adulti",
+        "type": "text"
+      },
+      "FAMILIES": {
+        "value": "Famiglie",
+        "type": "text"
+      },
+      "RETIRED_PEOPLE": {
+        "value": "Pensionati",
+        "type": "text"
+      }
+    },
+    "LINK": {
+      "IMPROVE_ACCURACY_BY": {
+        "value": "Migliora la precisione",
+        "type": "text"
+      },
+      "SPECIFYING FOR EACH BUILDING": {
+        "value": "specificando per ogni edificio",
+        "type": "text"
+      }
+    },
+    "ADVANCED": {
+      "SELECT_BUILDING_HEADING": {
+        "value": "Clicca sull'edificio che vuoi specificare ora",
+        "type": "text"
+      },
+      "USE": {
+        "value": "Che tipo di edificio è?",
+        "type": "text"
+      },
+      "USER_PROFILE_HEADING": {
+        "value": "Qual è il profilo più comune in questo edificio?",
+        "type": "text"
+      },
+      "NEW_NAME": {
+        "value": "Nuovo nome",
+        "type": "text"
+      },
+      "YEAR_HEADING": {
+        "value": "Quando è stato costruito questo edificio?",
+        "type": "text"
+      },
+      "DWELLINGS": {
+        "HEADING": {
+          "value": "Quante abitazioni in questo edificio partecipano alla comunità?",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "Abitazioni",
+          "type": "text"
+        }
+      },
+      "OCCUPANTS": {
+        "HEADING": {
+          "value": "Qual è il numero medio di occupanti in ciascuna di queste abitazioni?",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "Occupanti medi",
+          "type": "text"
+        }
+      },
+      "MEMBER": {
+        "HEADING": {
+          "value": "Quali membri hanno delle abitazioni in questo edificio?",
+          "type": "text"
+        },
+        "HINT": {
+          "value": "Se non hai ancora creato il membro, clicca qui sotto",
+          "type": "text"
+        },
+        "CREATE_MEMBER": {
+          "value": "Crea membro",
+          "type": "text"
+        }
+      },
+      "INHERIT_PROPERTIES": {
+        "QUESTION": {
+          "value": "Questo edificio è simile a uno precedente?",
+          "type": "text"
+        },
+        "INHERIT": {
+          "value": "Eredita proprietà",
+          "type": "text"
+        },
+        "FROM": {
+          "value": "Seleziona un edificio",
+          "type": "text"
+        },
+        "HINT": {
+          "value": "Questo è l'edificio da cui si ereditano le proprietà.",
+          "type": "text"
+        },
+        "DONT_INHERIT": {
+          "value": "Chiudi",
+          "type": "text"
+        }
+      },
+      "SLIDER": {
+        "1": {
+          "value": "Fino al 1945",
+          "type": "text"
+        },
+        "2": {
+          "value": "1945 - 1969",
+          "type": "text"
+        },
+        "3": {
+          "value": "1970 - 1979",
+          "type": "text"
+        },
+        "4": {
+          "value": "1980 - 1989",
+          "type": "text"
+        },
+        "5": {
+          "value": "1990 - 1999",
+          "type": "text"
+        },
+        "6": {
+          "value": "2000 - 2010",
+          "type": "text"
+        },
+        "7": {
+          "value": "Dal 2010",
+          "type": "text"
+        }
+      }
+    }
+  },
+  "MAP": {
+    "SEARCH": {
+      "value": "Cerca posizione",
+      "type": "text"
+    }
+  },
+  "CREATE_SCENARIOS": {
+    "INTRO": {
+      "HEADING": {
+        "value": "Crea un nuovo scenario",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Seleziona un'opzione per iniziare a creare",
+        "type": "text"
+      }
+    },
+    "GOAL_MENU": {
+      "HEADING": {
+        "value": "Qual è l'obiettivo principale del tuo scenario?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Seleziona una delle opzioni predefinite o crea la tua",
+        "type": "text"
+      },
+      "SELF_SUFFICIENCY": {
+        "GOAL": {
+          "value": "Autosufficienza",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Riduci la tua dipendenza da fonti esterne",
+          "type": "text"
+        },
+        "ALERT": {
+          "value": "Didascalia narrativa",
+          "type": "text"
+        },
+        "HEADING": {
+          "value": "Quanta autosufficienza vuoi raggiungere?",
+          "type": "text"
+        }
+      },
+      "ELECTRIFICATION": {
+        "GOAL": {
+          "value": "Elettrificazione",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Passa all'elettricità per un'energia domestica più verde.",
+          "type": "text"
+        }
+      },
+      "RESILIENCE": {
+        "GOAL": {
+          "value": "Resilienza energetica",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Aumenta la tua indipendenza di fronte agli interruzioni di corrente",
+          "type": "text"
+        }
+      },
+      "GUIDED": {
+        "GOAL": {
+          "value": "Non sono sicuro",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Lascia che ti guidiamo per scoprire il miglior obiettivo per te",
+          "type": "text"
+        }
+      },
+      "E_MOBILITY": {
+        "GOAL": {
+          "value": "Mobilità elettrica",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Mobilità elettrica",
+          "type": "text"
+        }
+      },
+      "OTHER": {
+        "GOAL": {
+          "value": "Qualcos'altro",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Il mio obiettivo non è incluso tra i precedenti",
+          "type": "text"
+        }
+      },
+      "MORE_RENEWABLE_ENERGY": {
+        "GOAL": {
+          "value": "Più rinnovabili",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Transizione alle energie rinnovabili per soluzioni energetiche più pulite e sostenibili",
+          "type": "text"
+        }
+      },
+      "HIGHER_EFFICIENCY": {
+        "GOAL": {
+          "value": "Maggiore efficienza",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Ottimizza per la sostenibilità e il risparmio sui costi",
+          "type": "text"
+        }
+      }
+    },
+    "SELF_SUFFICIENCY": {
+      "BODY": {
+        "value": "Trascina il cursore dal 0% (dipendenza totale) al 100% (autosufficienza totale)",
+        "type": "text"
+      },
+      "ALERT": {
+        "value": "{CREATE_SCENARIOS.GOAL_MENU.SELF_SUFFICIENCY.ALERT}",
+        "type": "text"
+      }
+    }
+  },
+  "ONBOARDING": {
+    "HEADING": {
+      "value": "Benvenuto! Cosa vorresti fare oggi?",
+      "type": "text"
+    },
+    "BODY": {
+      "value": "Accedi",
+      "type": "text"
+    },
+    "ADVANCED_LABEL": {
+      "value": "Avanzato",
+      "type": "text"
+    },
+    "OPTIONS": {
+      "NEW_COMMUNITY": {
+        "value": "Crea una comunità",
+        "type": "text"
+      },
+      "ACCESS_RESULTS": {
+        "value": "Accedi ai risultati precedenti per la mia comunità",
+        "type": "text"
+      },
+      "CREATE_SCENARIOS": {
+        "value": "Esplora alternative per la mia comunità",
+        "type": "text"
+      },
+      "ADVANCED_MODELLING": {
+        "value": "Sviluppa un modello dettagliato della mia comunità",
+        "type": "text"
+      },
+      "NETWORK_SIZING": {
+        "value": "Dimensiona la rete della mia comunità (termica o elettrica)",
+        "type": "text"
+      },
+      "OTHER_OPTION": {
+        "value": "Qualcos'altro",
+        "type": "text"
+      }
+    },
+    "SEE_RESULTS": {
+      "CAPTION": {
+        "value": "Monitora e analizza l'uso e l'impatto dell'energia.",
+        "type": "text"
+      }
+    },
+    "CREATE_SCENARIOS": {
+      "CAPTION": {
+        "value": "Pianifica strategie per ottimizzare il consumo e l'efficienza energetica.",
+        "type": "text"
+      }
+    },
+    "ADVANCED_MODELLING": {
+      "CAPTION": {
+        "value": "Modellazione sofisticata per ottimizzare le dinamiche energetiche all'interno della tua comunità.",
+        "type": "text"
+      }
+    },
+    "NETWORK_SIZING": {
+      "CAPTION": {
+        "value": "Scala l'infrastruttura energetica per soddisfare le esigenze della comunità in modo efficiente.",
+        "type": "text"
+      }
+    }
+  },
+  "FAQ": {
+    "HEADING": {
+      "value": "FAQ",
+      "type": "text"
+    },
+    "Q1": {
+      "value": "Cos'è questo strumento?",
+      "type": "text"
+    },
+    "A1": {
+      "value": "LocalRES Planning Tool è una piattaforma basata sul web volta a fornire supporto alle Comunità Energetiche nei processi decisionali, sia durante le fasi preliminari della creazione di una comunità, sia durante l'ideazione di nuove azioni all'interno della comunità.",
+      "type": "text"
+    },
+    "Q2": {
+      "value": "Questo strumento è adatto a me?",
+      "type": "text"
+    },
+    "A2": {
+      "value": "Speriamo di sì! Dato che LocalRES Planning Tool offre moduli per i casi in cui gli utenti non dispongono di molti dati o di una profonda conoscenza sull'energia, e per profili professionali o comunità con una grande quantità di informazioni, lo strumento può adattarsi al tuo caso particolare in modo che tu riceva sempre input pertinenti. Ma naturalmente, più dati fornisci, maggiore sarà l'accuratezza che otterrai!",
+      "type": "text"
+    },
+    "Q3": {
+      "value": "E se non so come usarlo?",
+      "type": "text"
+    },
+    "A3": {
+      "value": "Placeholder",
+      "type": "text"
+    }
+  },
+  "RESOURCES": {
+    "HEADING": {
+      "value": "Centro di conoscenza",
+      "type": "text"
+    },
+    "GLOSSARY": {
+      "HEADING": {
+        "value": "Glossario",
+        "type": "text"
+      }
+    },
+    "SOURCES": {
+      "HEADING": {
+        "value": "Fonti rilevanti",
+        "type": "text"
+      }
+    }
+  },
+  "LOG_IN": {
+    "HEADING": {
+      "value": "Bentornato!",
+      "type": "text"
+    },
+    "LOG_IN": {
+      "value": "Accedi",
+      "type": "text"
+    },
+    "PASSWORD_HINT": {
+      "value": "La tua password deve essere lunga almeno 8 caratteri.",
+      "type": "text"
+    },
+    "USER": {
+      "value": "Utente",
+      "type": "text"
+    },
+    "": {
+      "value": "Password",
+      "type": "text"
+    },
+    "NO_ACCOUNT": {
+      "value": "Non hai un account?",
+      "type": "text"
+    },
+    "CREATE_ACCOUNT": {
+      "value": "Crea un account",
+      "type": "text"
+    },
+    "RESET_PASSWORD": {
+      "value": "Reimposta la tua password",
+      "type": "text"
+    }
+  }
+}

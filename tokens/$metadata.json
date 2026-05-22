@@ -1,0 +1,28 @@
+{
+  "tokenSetOrder": [
+    "core",
+    "semantic/colors",
+    "semantic/typography",
+    "semantic/layout",
+    "style/sharper",
+    "style/default",
+    "style/rounder",
+    "components/selectable/button",
+    "components/selectable/card",
+    "components/selectable/formControl",
+    "components/selectable/icon",
+    "components/selectable/menu",
+    "components/selectable/slider",
+    "components/selectable/toggle",
+    "components/selectable/textInput",
+    "components/non-selectable/badge",
+    "components/non-selectable/tooltip",
+    "brand/localRes",
+    "brand/enpower",
+    "brand/creteValley",
+    "language/english",
+    "language/spanish",
+    "language/german",
+    "language/italian"
+  ]
+}

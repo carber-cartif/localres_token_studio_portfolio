@@ -1,0 +1,80 @@
+{
+  "color": {
+    "primary": {
+      "softest": {
+        "value": "{color.oceanic.25}",
+        "type": "color"
+      },
+      "softer": {
+        "value": "{color.oceanic.50}",
+        "type": "color"
+      },
+      "soft": {
+        "value": "{color.oceanic.300}",
+        "type": "color"
+      },
+      "base": {
+        "value": "{color.oceanic.500}",
+        "type": "color"
+      },
+      "strong": {
+        "value": "{color.oceanic.600}",
+        "type": "color"
+      },
+      "stronger": {
+        "value": "{color.oceanic.800}",
+        "type": "color"
+      }
+    },
+    "accent": {
+      "softest": {
+        "value": "{color.emerald.25}",
+        "type": "color"
+      },
+      "softer": {
+        "value": "{color.emerald.50}",
+        "type": "color"
+      },
+      "soft": {
+        "value": "{color.emerald.300}",
+        "type": "color"
+      },
+      "base": {
+        "value": "{color.emerald.600}",
+        "type": "color"
+      },
+      "strong": {
+        "value": "{color.emerald.700}",
+        "type": "color"
+      },
+      "stronger": {
+        "value": "{color.emerald.800}",
+        "type": "color"
+      }
+    }
+  },
+  "fontFamily": {
+    "font": {
+      "value": "Inter",
+      "type": "fontFamilies"
+    }
+  },
+  "text": {
+    "projectName": {
+      "value": "ENPOWER",
+      "type": "text"
+    }
+  },
+  "fontWeight": {
+    "semiBold": {
+      "value": "Semi Bold",
+      "type": "fontWeights",
+      "description": "IMPORTANT: Update in case the font family associated to the project changes.\nFor 'Roboto' and 'Open Sans' font families: SemiBold.\nFor 'Inter' font family: Semi Bold."
+    },
+    "extraBold": {
+      "value": "Extra Bold",
+      "type": "fontWeights",
+      "description": "IMPORTANT: Update in case the font family associated to the project changes.\nFor 'Roboto' and 'Open Sans' font families: ExtraBold.\nFor 'Inter' font family: Extra Bold."
+    }
+  }
+}

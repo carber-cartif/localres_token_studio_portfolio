@@ -1,0 +1,13 @@
+{
+  "tooltip": {
+    "value": {
+      "fill": "{color.primary.stronger}",
+      "verticalPadding": "{space.50}",
+      "horizontalPadding": "{space.75}",
+      "borderRadius": "{borderRadius.tooltip}",
+      "boxShadow": "{boxShadow.l}",
+      "maxWidth": "160"
+    },
+    "type": "composition"
+  }
+}

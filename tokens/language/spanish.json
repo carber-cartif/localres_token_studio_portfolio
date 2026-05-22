@@ -1,0 +1,512 @@
+{
+  "NAVIGATION": {
+    "ADD_DETAILS": {
+      "value": "AÑADE DETALLES PARA MEJORAR LA PRECISIÓN",
+      "type": "text"
+    },
+    "BACK": {
+      "value": "Volver",
+      "type": "text"
+    },
+    "CANCEL": {
+      "value": "Cancelar",
+      "type": "text"
+    },
+    "CLOSE": {
+      "value": "Cerrar",
+      "type": "text"
+    },
+    "CONTINUE": {
+      "value": "Continuar",
+      "type": "text"
+    },
+    "COPYRIGHT": {
+      "value": "Copyright © Fundación CARTIF. Todos los derechos reservados",
+      "type": "text"
+    },
+    "NEXT": {
+      "value": "Siguiente",
+      "type": "text"
+    },
+    "OK": {
+      "value": "Aceptar",
+      "type": "text"
+    },
+    "QUIT": {
+      "value": "Salir",
+      "type": "text"
+    },
+    "SAVE": {
+      "value": "Guardar",
+      "type": "text"
+    },
+    "SEE_MORE": {
+      "value": "Ver más",
+      "type": "text"
+    },
+    "SEE_LESS": {
+      "value": "Ver menos",
+      "type": "text"
+    }
+  },
+  "LANDING": {
+    "DISPLAY": {
+      "value": "Descubre el poder de las personas trabajando juntas",
+      "type": "text"
+    },
+    "SUB_DISPLAY": {
+      "value": "¿Cuáles son los beneficios? ¿Cuáles son las mejores opciones para ti? ¡Crea tu comunidad energética y descúbrelo!",
+      "type": "text"
+    },
+    "MAIN_CTA": {
+      "value": "Empezar",
+      "type": "text"
+    },
+    "SECONDARY_CTA": {
+      "value": "Ver módulos",
+      "type": "text"
+    },
+    "MODULES": {
+      "HEADING": {
+        "value": "Obtén lo que realmente necesitas",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Elige entre los diferentes módulos según tus intereses",
+        "type": "text"
+      },
+      "BASIC": {
+        "HEADING": {
+          "value": "Modelado guiado",
+          "type": "text"
+        }
+      },
+      "ADVANCED": {
+        "HEADING": {
+          "value": "Modelado avanzado",
+          "type": "text"
+        }
+      },
+      "NETWORKS": {
+        "HEADING": {
+          "value": "Dimensionamiento de redes",
+          "type": "text"
+        }
+      }
+    },
+    "PRIVACY_POLICY": {
+      "value": "Política de privacidad",
+      "type": "text"
+    },
+    "TERMS_AND_CONDITIONS": {
+      "value": "Términos y condiciones",
+      "type": "text"
+    }
+  },
+  "BASELINE": {
+    "LOCATION": {
+      "HEADING": {
+        "value": "¿Dónde está tu comunidad?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Selecciona en el mapa o busca una dirección",
+        "type": "text"
+      },
+      "ALERT": {
+        "value": "Para crear tu comunidad, necesitamos saber su ubicación. Por favor, proporciona una para continuar",
+        "type": "text"
+      }
+    },
+    "SIZE": {
+      "BASIC": {
+        "HEADING": {
+          "value": "¿Cuántos edificios hay en tu comunidad?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Selecciona el número de miembros",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "edificios",
+          "type": "text"
+        }
+      }
+    },
+    "ALERT": {
+      "QUIT": {
+        "HEADING": {
+          "value": "¿Estás seguro de que quieres salir?",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Si no completas este conjunto de pasos, perderás el progreso.",
+          "type": "text"
+        }
+      },
+      "NO_PAGE": {
+        "HEADING": {
+          "value": "Aquí aún no hay nada que ver...",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Actualmente estamos desarrollando esta página. ¡Vuelve pronto!",
+          "type": "text"
+        }
+      },
+      "ERROR": {
+        "HEADING": {
+          "value": "¡Ups!",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Página no encontrada (Error 404)",
+          "type": "text"
+        }
+      },
+      "LOG_IN": {
+        "HEADING": {
+          "value": "Se requiere iniciar sesión",
+          "type": "text"
+        },
+        "BODY": {
+          "value": "Para acceder a esta sección debes estar registrado.",
+          "type": "text"
+        },
+        "SUCCESS": {
+          "value": "Sesión iniciada con éxito",
+          "type": "text"
+        },
+        "ERROR": {
+          "value": "Inicio de sesión incorrecto",
+          "type": "text"
+        },
+        "ERROR_BODY": {
+          "value": "Tu cuenta o contraseña son incorrectas.",
+          "type": "text"
+        }
+      },
+      "KEEP_ADDING_DETAILS": {
+        "HEADING": {
+          "value": "Continúa agregando detalles",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "No has revisado todos los edificios de tu comunidad",
+          "type": "text"
+        }
+      }
+    },
+    "USE": {
+      "HEADING": {
+        "value": "¿Cuál es el tipo principal de edificio en tu comunidad?",
+        "type": "text"
+      },
+      "SINGLE_FAMILY_HOUSES": {
+        "value": "Casas unifamiliares",
+        "type": "text"
+      },
+      "MULTI_FAMILY_HOUSES": {
+        "value": "Casas multifamiliares",
+        "type": "text"
+      },
+      "OFFICES": {
+        "value": "Oficinas",
+        "type": "text"
+      },
+      "APARTMENT_BLOCKS": {
+        "value": "Bloques de apartamentos",
+        "type": "text"
+      },
+      "COMMERCIAL": {
+        "value": "Comerciales",
+        "type": "text"
+      },
+      "PUBLIC": {
+        "value": "Públicos",
+        "type": "text"
+      }
+    },
+    "USER_PROFILE": {
+      "HEADING": {
+        "value": "¿Cuál es el perfil más común en tu comunidad?",
+        "type": "text"
+      },
+      "STUDENTS": {
+        "value": "Estudiantes",
+        "type": "text"
+      },
+      "ADULTS": {
+        "value": "Adultos",
+        "type": "text"
+      },
+      "FAMILIES": {
+        "value": "Familias",
+        "type": "text"
+      },
+      "RETIRED_PEOPLE": {
+        "value": "Personas retiradas",
+        "type": "text"
+      }
+    },
+    "LINK": {
+      "IMPROVE_ACCURACY_BY": {
+        "value": "Mejora la precisión",
+        "type": "text"
+      }
+    },
+    "ADVANCED": {
+      "SELECT_BUILDING_HEADING": {
+        "value": "Haz clic en el edificio que ahora quieres especificar",
+        "type": "text"
+      },
+      "USE": {
+        "value": "¿Qué tipo de edificio es?",
+        "type": "text"
+      },
+      "USER_PROFILE_HEADING": {
+        "value": "¿Cuál es el perfil más común en este edificio?",
+        "type": "text"
+      },
+      "NEW_NAME": {
+        "value": "Nuevo nombre",
+        "type": "text"
+      },
+      "YEAR_HEADING": {
+        "value": "¿Cuándo fue construido este edificio?",
+        "type": "text"
+      },
+      "DWELLINGS": {
+        "HEADING": {
+          "value": "¿Cuántas viviendas de este edificio participan en la comunidad?",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "Viviendas",
+          "type": "text"
+        }
+      },
+      "OCCUPANTS": {
+        "HEADING": {
+          "value": "¿Cuál es el número promedio de ocupantes en cada una de estas viviendas?",
+          "type": "text"
+        },
+        "LABEL": {
+          "value": "Ocupantes promedio",
+          "type": "text"
+        }
+      },
+      "MEMBER": {
+        "HEADING": {
+          "value": "¿Qué miembros tienen alguna vivienda en este edificio?",
+          "type": "text"
+        },
+        "HINT": {
+          "value": "Si aún no has creado el miembro, haz clic abajo",
+          "type": "text"
+        },
+        "CREATE_MEMBER": {
+          "value": "Crear miembro",
+          "type": "text"
+        }
+      },
+      "INHERIT_PROPERTIES": {
+        "QUESTION": {
+          "value": "¿Es este edificio similar a uno anterior?",
+          "type": "text"
+        },
+        "INHERIT": {
+          "value": "Heredar propiedades",
+          "type": "text"
+        },
+        "FROM": {
+          "value": "Selecciona un edificio",
+          "type": "text"
+        },
+        "HINT": {
+          "value": "Este es el edificio del cual se heredan las propiedades.",
+          "type": "text"
+        },
+        "DONT_INHERIT": {
+          "value": "Cerrar",
+          "type": "text"
+        }
+      },
+      "SLIDER": {
+        "1": {
+          "value": "Hasta 1945",
+          "type": "text"
+        },
+        "2": {
+          "value": "1945 - 1969",
+          "type": "text"
+        },
+        "3": {
+          "value": "1970 - 1979",
+          "type": "text"
+        },
+        "4": {
+          "value": "1980 - 1989",
+          "type": "text"
+        },
+        "5": {
+          "value": "1990 - 1999",
+          "type": "text"
+        },
+        "6": {
+          "value": "2000 - 2010",
+          "type": "text"
+        },
+        "7": {
+          "value": "Desde 2010",
+          "type": "text"
+        }
+      }
+    }
+  },
+  "MAP": {
+    "SEARCH": {
+      "value": "Buscar ubicación",
+      "type": "text"
+    }
+  },
+  "CREATE_SCENARIOS": {
+    "GOAL_MENU": {
+      "HEADING": {
+        "value": "¿Cuál es el objetivo principal de tu escenario?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Selecciona una de las opciones predefinidas o crea la tuya propia",
+        "type": "text"
+      },
+      "SELF_SUFFICIENCY": {
+        "GOAL": {
+          "value": "Autosuficiencia",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Reduce tu dependencia de fuentes externas",
+          "type": "text"
+        },
+        "ALERT": {
+          "value": "Placeholder de narrativa",
+          "type": "text"
+        }
+      },
+      "ELECTRIFICATION": {
+        "GOAL": {
+          "value": "Electrificación",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Placeholder",
+          "type": "text"
+        }
+      },
+      "RESILIENCE": {
+        "GOAL": {
+          "value": "Resiliencia energética",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Aumenta la independencia ante cortes de suministro",
+          "type": "text"
+        }
+      },
+      "GUIDED": {
+        "GOAL": {
+          "value": "No estoy seguro",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Déjanos guiarte para descubrir el mejor objetivo para ti",
+          "type": "text"
+        }
+      },
+      "E_MOBILITY": {
+        "GOAL": {
+          "value": "Movilidad eléctrica",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Movilidad eléctrica",
+          "type": "text"
+        }
+      },
+      "OTHER": {
+        "GOAL": {
+          "value": "Otra cosa",
+          "type": "text"
+        },
+        "CAPTION": {
+          "value": "Mi objetivo no está incluido entre los anteriores",
+          "type": "text"
+        }
+      }
+    },
+    "SELF_SUFFICIENCY": {
+      "HEADING": {
+        "value": "¿Cuánta autosuficiencia te gustaría lograr?",
+        "type": "text"
+      },
+      "BODY": {
+        "value": "Arrastra el control deslizante desde 0% (dependencia total) hasta 100% (autosuficiencia total)",
+        "type": "text"
+      },
+      "ALERT": {
+        "value": "{CREATE_SCENARIOS.GOAL_MENU.SELF_SUFFICIENCY.ALERT}",
+        "type": "text"
+      }
+    }
+  },
+  "MENU": {
+    "HOME": {
+      "value": "Inicio",
+      "type": "text"
+    },
+    "ABOUT": {
+      "value": "Acerca del proyecto",
+      "type": "text"
+    },
+    "SETTINGS": {
+      "value": "Configuración",
+      "type": "text"
+    },
+    "LOG_OUT": {
+      "value": "Cerrar sesión",
+      "type": "text"
+    }
+  },
+  "LANGUAGE_MENU": {
+    "LANGUAGE": {
+      "value": "Idioma",
+      "type": "text"
+    },
+    "ENGLISH": {
+      "value": "Inglés",
+      "type": "text"
+    },
+    "SPANISH": {
+      "value": "Español",
+      "type": "text"
+    },
+    "GERMAN": {
+      "value": "Alemán",
+      "type": "text"
+    },
+    "ITALIAN": {
+      "value": "Italiano",
+      "type": "text"
+    },
+    "SWEDISH": {
+      "value": "Sueco",
+      "type": "text"
+    },
+    "BASQUE": {
+      "value": "Euskera",
+      "type": "text"
+    }
+  }
+}

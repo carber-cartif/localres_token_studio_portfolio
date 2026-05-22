@@ -1,0 +1,98 @@
+{
+  "color": {
+    "primary": {
+      "softest": {
+        "value": "{color.turquoise.25}",
+        "type": "color"
+      },
+      "softer": {
+        "value": "{color.turquoise.50}",
+        "type": "color"
+      },
+      "soft": {
+        "value": "{color.turquoise.200}",
+        "type": "color"
+      },
+      "base": {
+        "value": "{color.turquoise.500}",
+        "type": "color"
+      },
+      "strong": {
+        "value": "{color.turquoise.600}",
+        "type": "color"
+      },
+      "stronger": {
+        "value": "{color.turquoise.700}",
+        "type": "color"
+      }
+    },
+    "accent": {
+      "softest": {
+        "value": "{color.pink.25}",
+        "type": "color"
+      },
+      "softer": {
+        "value": "{color.pink.50}",
+        "type": "color"
+      },
+      "soft": {
+        "value": "{color.pink.300}",
+        "type": "color"
+      },
+      "base": {
+        "value": "{color.pink.600}",
+        "type": "color"
+      },
+      "strong": {
+        "value": "{color.pink.700}",
+        "type": "color"
+      },
+      "stronger": {
+        "value": "{color.pink.800}",
+        "type": "color"
+      }
+    }
+  },
+  "fontFamily": {
+    "font": {
+      "value": "Open Sans",
+      "type": "fontFamilies",
+      "description": "Project's font family"
+    },
+    "link": {
+      "value": "Roboto",
+      "type": "fontFamilies"
+    }
+  },
+  "text": {
+    "projectName": {
+      "value": "LocalRES",
+      "type": "text"
+    }
+  },
+  "fontWeight": {
+    "semiBold": {
+      "value": "SemiBold",
+      "type": "fontWeights",
+      "description": "IMPORTANT: Update in case the font family associated to the project changes.\nFor 'Roboto' and 'Open Sans' font families: SemiBold.\nFor 'Inter' font family: Semi Bold."
+    },
+    "extraBold": {
+      "value": "ExtraBold",
+      "type": "fontWeights",
+      "description": "IMPORTANT: Update in case the font family associated to the project changes.\nFor 'Roboto' and 'Open Sans' font families: ExtraBold.\nFor 'Inter' font family: Extra Bold.\n"
+    }
+  },
+  "surface-copy": {
+    "value": {
+      "horizontalPadding": "{space.125}",
+      "borderRadius": "{borderRadius.button}",
+      "minHeight": "{size.buttonHeight.m}",
+      "minWidth": "{size.buttonHeight.m}*2.5",
+      "maxWidth": "312",
+      "itemSpacing": "{space.75}",
+      "boxShadow": "{boxShadow.xs}",
+      "maxHeight": "24"
+    },
+    "type": "composition"
+  }
+}

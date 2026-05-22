@@ -1,0 +1,55 @@
+{
+  "toggle": {
+    "handle": {
+      "value": {
+        "boxShadow": "{boxShadow.xs}",
+        "sizing": "{size.toggleHandle}",
+        "fill": "{color.toggle.handle}"
+      },
+      "type": "composition"
+    },
+    "rail": {
+      "value": {
+        "height": "{size.toggleRail}",
+        "width": "{size.toggleRail}*2"
+      },
+      "type": "composition"
+    }
+  },
+  "size": {
+    "toggleHandle": {
+      "value": "{size.icon.m}",
+      "type": "sizing"
+    },
+    "toggleRail": {
+      "value": "{size.icon.l}",
+      "type": "sizing"
+    }
+  },
+  "color": {
+    "toggle": {
+      "handle": {
+        "value": "{color.neutral.white}",
+        "type": "color"
+      },
+      "rail": {
+        "default": {
+          "value": "{color.neutral.base}",
+          "type": "color"
+        },
+        "default-disabled": {
+          "value": "{color.neutral.soft}",
+          "type": "color"
+        },
+        "selected": {
+          "value": "{color.primary.base}",
+          "type": "color"
+        },
+        "selected-disabled": {
+          "value": "{color.primary.soft}",
+          "type": "color"
+        }
+      }
+    }
+  }
+}
